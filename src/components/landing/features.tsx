@@ -4,7 +4,8 @@ import { IconArrowRight, IconCheck } from "@tabler/icons-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
-import { badgeVariants, Button, EASE, LANDSCAPE_SRC, Section } from "@/components/landing/ui";
+import { badgeVariants, Button, EASE, Section } from "@/components/landing/ui";
+import { PurpleLandscape } from "@/components/landing/purple-landscape";
 
 type Feature = {
   tab: string;
@@ -117,17 +118,14 @@ export function Features() {
           aria-hidden
           className="relative mt-12 aspect-[4/5] overflow-hidden rounded-2xl bg-(--ink-2) outline-1 -outline-offset-1 outline-white/10 sm:mt-16 sm:aspect-[16/9] lg:aspect-[12/5]"
         >
-          <motion.img
-            src={LANDSCAPE_SRC}
-            alt=""
-            width={1536}
-            height={1024}
-            loading="lazy"
+          <motion.div
             initial={false}
             animate={reduceMotion ? { scale: 1.04 } : feature.frame}
             transition={{ duration: 1.4, ease: EASE }}
-            className="absolute inset-0 size-full object-cover"
-          />
+            className="absolute inset-0"
+          >
+            <PurpleLandscape className="size-full" />
+          </motion.div>
           <div className="absolute inset-0 bg-(--ink)/15" />
 
           <div className="absolute inset-0 grid place-items-center p-6">

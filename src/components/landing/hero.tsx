@@ -16,8 +16,9 @@ import {
 } from "motion/react";
 import { Fragment, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
-import { Button, EASE, BrandMark, LANDSCAPE_SRC, TOKENS } from "@/components/landing/ui";
-import { Dashboard } from "@/components/landing/dashboard";
+import { Button, EASE, BrandMark, TOKENS } from "@/components/landing/ui";
+import { HeroVisual } from "@/components/landing/hero-visual";
+import { PurpleLandscape } from "@/components/landing/purple-landscape";
 
 const NAV_LINKS = [
   { href: "#services", label: "Services" },
@@ -27,14 +28,6 @@ const NAV_LINKS = [
   { href: "#leadership", label: "Leadership" },
 ];
 
-const CAPABILITIES = [
-  "ERP systems",
-  "E-Government",
-  "Custom software",
-  "Edqio for schools",
-  "Global sourcing",
-  "Logistics",
-];
 
 const focusRing =
   "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--paper)";
@@ -160,29 +153,11 @@ export function Hero() {
               backfaceVisibility: "hidden",
             }}
           >
-            <Dashboard />
+            <HeroVisual />
           </motion.div>
         </div>
 
-        <div className="relative z-30 mx-auto max-w-6xl px-6 pt-10 pb-16 text-center">
-          <motion.p {...reveal(1.2)} className="text-sm text-(--paper)/60">
-            One partner for the systems you run and the goods you move
-          </motion.p>
-          <ul
-            role="list"
-            className="mt-6 grid grid-cols-2 items-center justify-items-center gap-x-8 gap-y-4 sm:grid-cols-3 lg:grid-cols-6"
-          >
-            {CAPABILITIES.map((item, i) => (
-              <motion.li
-                key={item}
-                {...reveal(1.3 + i * 0.07)}
-                className="text-base font-medium tracking-tight text-(--paper)/75"
-              >
-                {item}
-              </motion.li>
-            ))}
-          </ul>
-        </div>
+        <div className="h-16 sm:h-24" />
       </section>
     </div>
   );
@@ -201,17 +176,9 @@ function Landscape({
       className={cn("pointer-events-none absolute inset-0 overflow-hidden", className)}
     >
       <motion.div style={{ y }} className="absolute inset-x-0 -top-40 bottom-0">
-        <img
-          src={LANDSCAPE_SRC}
-          alt=""
-          width={1536}
-          height={1024}
-          fetchPriority="high"
-          className="size-full object-cover object-[center_75%]"
-        />
+        <PurpleLandscape className="size-full" />
       </motion.div>
-      <div className="absolute inset-0 bg-(--ink)/55" />
-      <div className="absolute inset-0 bg-(--rust)/40 mix-blend-multiply" />
+      <div className="absolute inset-0 bg-(--ink)/35" />
       <div className="absolute inset-x-0 top-0 h-[58%] bg-linear-to-b from-(--dusk) via-(--ink-2)/90 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 h-48 bg-linear-to-t from-(--ink) via-(--ink)/70 to-transparent" />
     </div>

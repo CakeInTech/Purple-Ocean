@@ -3,7 +3,8 @@
 import { IconArrowRight } from "@tabler/icons-react";
 import { animate, motion, useMotionTemplate, useMotionValue, useReducedMotion, useSpring } from "motion/react";
 import { useId, type PointerEvent } from "react";
-import { Button, EASE, BrandMark, LANDSCAPE_SRC, Section } from "@/components/landing/ui";
+import { Button, EASE, BrandMark, Section } from "@/components/landing/ui";
+import { PurpleLandscape } from "@/components/landing/purple-landscape";
 
 const BAYER = [
   [0, 8, 2, 10],
@@ -63,12 +64,7 @@ export function Cta() {
             onPointerLeave={() => setReveal(0)}
             className="relative isolate flex min-h-[440px] flex-col justify-between overflow-hidden rounded-[14px] bg-[#0a0a0a] p-6 shadow-[0_1px_2px_rgba(0,0,0,0.6),0_4px_12px_-2px_rgba(0,0,0,0.55),0_16px_32px_-12px_rgba(0,0,0,0.7)] sm:min-h-[480px] sm:p-10"
           >
-            <img
-              src={LANDSCAPE_SRC}
-              alt=""
-              aria-hidden
-              className="absolute inset-0 -z-10 size-full object-cover object-[50%_62%] saturate-[1.15]"
-            />
+            <PurpleLandscape className="absolute inset-0 -z-10" />
             <motion.div
               aria-hidden
               className="pointer-events-none absolute inset-0 -z-10 opacity-45 mix-blend-overlay [image-rendering:pixelated]"

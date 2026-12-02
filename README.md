@@ -15,7 +15,9 @@ npm run build    # product## Where things live
 | --- | --- |
 | `src/app/page.tsx` | The homepage: the order of sections. |
 | `src/components/landing/ui.tsx` | Shared tokens (`--brand` is the purple accent), buttons, section shell. |
-| `src/components/landing/hero.tsx` + `dashboard.tsx` | Nav, headline and the sample client-portal mock. |
+| `src/components/landing/hero.tsx` + `hero-visual.tsx` | Nav, headline and the offer cards on a purple dither-wave panel. |
+| `src/components/landing/purple-landscape.tsx` | The landscape image re-rendered as a purple ordered dither. |
+| `src/components/ui/dither-shader.tsx`, `dither-wave.tsx` | Aceternity UI dither components. |
 | `src/components/landing/catalog.tsx` | What we build (ERP, E-Government, custom software, sourcing). |
 | `src/components/landing/features.tsx` | How we deliver: discover, build, integrate, support. |
 | `src/components/landing/workflows.tsx` | Interactive "connect every system" diagram. |
