@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { BrandMark, TOKENS } from "@/components/landing/ui";
+import { TOKENS } from "@/components/landing/ui";
+import { LogoStacked } from "@/components/brand/logo";
 
 const COLUMNS: { title: string; links: { label: string; href: string; badge?: string }[] }[] = [
   {
@@ -40,9 +41,8 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-6 pt-8 pb-10">
         <div className="grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-3 md:grid-cols-[1.5fr_repeat(3,1fr)]">
           <div className="col-span-full md:col-span-1">
-            <Link href="/" aria-label="Homepage" className={`flex w-fit items-center gap-2 ${focusRing}`}>
-              <BrandMark className="size-7 text-(--brand)" />
-              <span className="text-lg font-semibold tracking-tight">Purple Ocean</span>
+            <Link href="/" aria-label="Purple Ocean, home" className={`flex w-fit items-center gap-2 ${focusRing}`}>
+              <LogoStacked className="h-[4.5rem] w-auto text-(--paper)" />
             </Link>
             <p className="mt-4 max-w-[30ch] text-base text-pretty text-(--paper)/50 sm:text-sm">
               Software and trade, run from the UAE. ERP, E-Government, custom builds, Edqio for schools, and the shipments in between.

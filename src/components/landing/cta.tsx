@@ -3,7 +3,8 @@
 import { IconArrowRight } from "@tabler/icons-react";
 import { animate, motion, useMotionTemplate, useMotionValue, useReducedMotion, useSpring } from "motion/react";
 import { useId, type PointerEvent } from "react";
-import { Button, EASE, BrandMark, Section } from "@/components/landing/ui";
+import { Button, EASE, Section } from "@/components/landing/ui";
+import { LogoStacked } from "@/components/brand/logo";
 import { PurpleLandscape } from "@/components/landing/purple-landscape";
 
 const BAYER = [
@@ -86,15 +87,14 @@ export function Cta() {
 
             <motion.a
               href="/"
-              aria-label="Homepage"
+              aria-label="Purple Ocean, home"
               initial={{ opacity: 0, filter: reduceMotion ? "blur(0px)" : "blur(6px)" }}
               whileInView={{ opacity: 1, filter: "blur(0px)" }}
               viewport={{ once: true, amount: 0.5 }}
               transition={{ duration: 0.6, ease: EASE }}
               className="flex w-fit items-center gap-2.5 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--paper)"
             >
-              <BrandMark className="size-10 text-(--brand)" />
-              <span className="text-xl font-semibold tracking-tight">Purple Ocean</span>
+              <LogoStacked className="h-16 w-auto text-white sm:h-20" />
             </motion.a>
 
             <div className="mt-24 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">

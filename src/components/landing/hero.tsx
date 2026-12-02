@@ -16,7 +16,8 @@ import {
 } from "motion/react";
 import { Fragment, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
-import { Button, EASE, BrandMark, TOKENS } from "@/components/landing/ui";
+import { Button, EASE, TOKENS } from "@/components/landing/ui";
+import { LogoLockup } from "@/components/brand/logo";
 import { HeroVisual } from "@/components/landing/hero-visual";
 import { PurpleLandscape } from "@/components/landing/purple-landscape";
 
@@ -207,11 +208,10 @@ function SiteHeader() {
       >
         <Link
           href="/"
-          aria-label="Homepage"
+          aria-label="Purple Ocean, home"
           className={cn("flex items-center gap-2 rounded-sm", focusRing)}
         >
-          <BrandMark className="size-7 text-(--brand)" />
-          <span className="text-lg font-semibold tracking-tight">Purple Ocean</span>
+          <LogoLockup className="text-[1.05rem] text-(--paper)" />
         </Link>
 
         <ul role="list" className="hidden items-center gap-8 lg:flex">
