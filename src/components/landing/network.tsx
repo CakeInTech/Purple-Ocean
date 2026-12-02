@@ -46,22 +46,22 @@ const FEATURES: { icon: Icon; title: string; body: string }[] = [
   {
     icon: IconWorld,
     title: "A base in the UAE",
-    body: "Our free-zone office sits between East and West, close to the clients and suppliers we serve.",
+    body: "We are registered in a UAE free zone, a short flight from most of the suppliers and clients we work with.",
   },
   {
     icon: IconRoute,
     title: "Sourcing you can trust",
-    body: "We find and vet suppliers, check samples and quality, and negotiate on your behalf.",
+    body: "We shortlist suppliers, ask for samples, check the paperwork and negotiate, so you are not wiring money to a stranger.",
   },
   {
     icon: IconRefresh,
     title: "Shipping, coordinated",
-    body: "We book freight, handle paperwork and keep you updated until goods arrive.",
+    body: "We book the freight, chase the documents and tell you where your goods are before you have to ask.",
   },
   {
     icon: IconActivity,
-    title: "Software where you are",
-    body: "Systems we build are supported remotely and on site, for teams across the region.",
+    title: "Support across time zones",
+    body: "We support what we build remotely, and plan site visits into the contract when a project needs them.",
   },
 ];
 
@@ -360,8 +360,8 @@ export function Network() {
               id={`${id}-heading`}
               className="mt-6 max-w-[20ch] text-4xl tracking-tight text-balance sm:text-5xl"
             >
-              We connect East <br className="max-sm:hidden" />
-              to West
+              The UAE sits in the <br className="max-sm:hidden" />
+              middle. So do we.
             </h2>
             <Button href="#contact" variant="secondary" scheme="dark" size="lg" rounded className="mt-10">
               Ask about sourcing

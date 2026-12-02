@@ -45,7 +45,7 @@ export function Footer() {
               <span className="text-lg font-semibold tracking-tight">Purple Ocean</span>
             </Link>
             <p className="mt-4 max-w-[30ch] text-base text-pretty text-(--paper)/50 sm:text-sm">
-              ERP, E-Government and custom software, the Edqio school platform, and the supply lines behind them. Built from the UAE.
+              Software and trade, run from the UAE. ERP, E-Government, custom builds, Edqio for schools, and the shipments in between.
             </p>
           </div>
 

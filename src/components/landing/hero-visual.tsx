@@ -10,35 +10,34 @@ import {
   type Icon,
 } from "@tabler/icons-react";
 import { motion, useReducedMotion } from "motion/react";
-import { DitherWave } from "@/components/ui/dither-wave";
 import { EASE, MONO } from "@/components/landing/ui";
 
 const OFFERS: { icon: Icon; title: string; body: string; tags: string[]; href: string }[] = [
   {
     icon: IconDatabase,
     title: "ERP systems",
-    body: "Finance, procurement, stock and payroll on one system.",
+    body: "For when the books, the stock and the payroll finally agree with each other.",
     tags: ["Finance", "HR", "Reports"],
     href: "#services",
   },
   {
     icon: IconBuildingBank,
     title: "E-Government",
-    body: "Citizen portals, licensing and records with a full audit trail.",
+    body: "Licences people can apply for without queueing, and a record nobody can quietly edit.",
     tags: ["Portals", "Permits", "Audit"],
     href: "#services",
   },
   {
     icon: IconCode,
     title: "Custom software",
-    body: "Web and mobile apps and integrations, hosted and supported.",
+    body: "The tool your team keeps describing in meetings. We build it, then look after it.",
     tags: ["Web", "Mobile", "APIs"],
     href: "#services",
   },
   {
     icon: IconSchool,
     title: "Edqio for schools",
-    body: "Admissions, fees, bus tracking and report cards in one place.",
+    body: "Admissions, fees, the school bus and report cards, made for East African schools.",
     tags: ["Parents", "Fees", "Bus"],
     href: "#edqio",
   },
@@ -51,20 +50,11 @@ export function HeroVisual() {
 
   return (
     <div className="rounded-[20px] bg-[#141414] p-1.5 shadow-[0_40px_120px_-30px_rgba(110,60,200,0.45)] ring-1 ring-white/[0.06]">
-      <div className="relative isolate overflow-hidden rounded-[14px]">
-        <DitherWave
-          baseColor="#12081f"
-          dotColor="#7d45d1"
-          pixelSize={3.5}
-          scale={1.7}
-          contrast={1.05}
-          className="absolute inset-0 -z-10"
-        />
-        <div aria-hidden className="absolute inset-0 -z-10 bg-radial from-transparent from-30% to-[#0a0a0a]/70" />
+      <div className="relative isolate overflow-hidden rounded-[14px] bg-[#12081f] ring-1 ring-white/[0.06]">
 
         <div className="flex items-center justify-between px-5 pt-5 text-[11px] tracking-wider text-white/60 uppercase sm:px-8 sm:pt-7" style={MONO}>
           <span>Purple Ocean FZE</span>
-          <span className="hidden sm:inline">What we run for you</span>
+          <span className="hidden sm:inline">Where we spend our days</span>
         </div>
 
         <ul role="list" className="grid gap-3 p-5 sm:grid-cols-2 sm:gap-4 sm:p-8 lg:grid-cols-4">

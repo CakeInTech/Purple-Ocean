@@ -11,9 +11,9 @@ const EMAIL = "a.yusuf@purpleocean.us";
 const TOPICS = ["ERP", "E-Government", "Custom software", "Sourcing & logistics", "Edqio for my school", "Something else"];
 
 const PRINCIPLES = [
-  { title: "One accountable team", body: "The people who scope your system build it and support it." },
-  { title: "Plain contracts", body: "Scope, timeline and price agreed in writing before work starts." },
-  { title: "Built to last", body: "Audit trails, access control and documentation come as standard." },
+  { title: "One team, start to finish", body: "The people who scope your project build it, and pick up the phone afterwards." },
+  { title: "Everything in writing", body: "Scope, timeline and price agreed before we start. Changes get written down too." },
+  { title: "Made to be kept", body: "Audit trails, access control and handover documents come as standard, not extras." },
 ];
 
 export function Leadership() {
@@ -32,10 +32,11 @@ export function Leadership() {
         <motion.div {...reveal()} className="lg:col-span-5">
           <Eyebrow>Leadership</Eyebrow>
           <h2 id={`${id}-heading`} className="mt-6 max-w-[16ch] text-4xl font-medium tracking-tight text-balance sm:text-5xl">
-            Founder-led, from the UAE
+            Who you will be dealing with
           </h2>
           <p className="mt-6 max-w-[46ch] text-base text-pretty text-(--paper)/65 sm:text-lg">
-            Purple Ocean FZE is a free-zone company built to connect East and West through technology and trade.
+            Purple Ocean is run by its founder. The person who answers your first email stays accountable for
+            the work until it is done.
           </p>
         </motion.div>
 
@@ -59,8 +60,8 @@ export function Leadership() {
               </div>
             </div>
             <blockquote className="mt-8 max-w-[52ch] text-xl leading-snug tracking-tight text-pretty text-(--paper)/90 sm:text-2xl">
-              A. Yusuf founded Purple Ocean to build the systems governments and businesses run on, and the supply lines
-              that keep goods moving.
+              A. Yusuf founded Purple Ocean FZE and leads both sides of the business, the software projects and the
+              trade work. Most of our projects begin with a short email to the address below.
             </blockquote>
             <ul role="list" className="mt-10 grid gap-6 border-t border-white/[0.06] pt-6 sm:grid-cols-3">
               {PRINCIPLES.map((item) => (
@@ -122,10 +123,11 @@ export function Contact() {
         <div className="lg:col-span-5">
           <Eyebrow>Contact</Eyebrow>
           <h2 id={`${id}-heading`} className="mt-6 max-w-[14ch] text-4xl font-medium tracking-tight text-balance sm:text-5xl">
-            Tell us what you need
+            Start with a short note
           </h2>
           <p className="mt-6 max-w-[42ch] text-base text-pretty text-(--paper)/65 sm:text-lg">
-            A short note is enough. We reply with questions, a first plan, or the right person to talk to.
+            You do not need a spec. Tell us what is slowing you down, and we will come back with questions, a
+            rough plan, or an honest &ldquo;this one isn&apos;t for us&rdquo;.
           </p>
           <dl className="mt-10 space-y-5 text-sm">
             <div>

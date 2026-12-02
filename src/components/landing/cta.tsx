@@ -106,8 +106,8 @@ export function Cta() {
                 transition={{ duration: 0.7, ease: EASE, delay: 0.1 }}
                 className="max-w-[16ch] text-4xl tracking-tight text-balance sm:text-5xl lg:text-6xl"
               >
-                Let&apos;s make it <br className="max-sm:hidden" />
-                work together
+                Got something that <br className="max-sm:hidden" />
+                needs to work?
               </motion.h2>
               <motion.div
                 initial={{ opacity: 0, y: reduceMotion ? 0 : 12 }}

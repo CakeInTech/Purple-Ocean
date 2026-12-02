@@ -371,11 +371,12 @@ export function Workflows() {
               id={`${id}-heading`}
               className="max-w-[20ch] text-4xl font-medium tracking-tight text-balance sm:text-5xl"
             >
-              Connect every system in one build
+              Your old systems come with you
             </h2>
             <p className="mt-6 max-w-[48ch] text-base text-pretty text-(--paper)/65 sm:text-lg">
-              We map how your teams work, connect the systems you already run, and deliver one
-              platform. Plug in each piece to see it come together.
+              Almost nobody starts from a blank page. There is a legacy database, a few spreadsheets
+              and an approval process that lives in someone&apos;s head. We pull them into one
+              platform. Plug in the pieces below and watch it come together.
             </p>
           </div>
           <div className="flex items-center gap-2">

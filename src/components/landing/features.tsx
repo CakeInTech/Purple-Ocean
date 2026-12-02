@@ -24,7 +24,7 @@ const FEATURES: Feature[] = [
   {
     tab: "Discover",
     description:
-      "We sit with the people who will use the system, map how the work really flows, and agree scope and cost in writing.",
+      "We spend time with the people who will use the system every day, not only the ones signing off. Then we write down what we will build and what it costs, and both sides sign it.",
     card: {
       label: "Discovery · sample project",
       status: { text: "Signed off", tone: "success" },
@@ -37,7 +37,7 @@ const FEATURES: Feature[] = [
   {
     tab: "Build in sprints",
     description:
-      "Short sprints with a working demo at the end of each one, so you see the system take shape and steer it early.",
+      "We work in two-week stretches and show you something real at the end of each. If it is wrong, you find out early, while it is still cheap to fix.",
     card: {
       label: "Features delivered",
       status: { text: "On plan", tone: "warning" },
@@ -50,7 +50,7 @@ const FEATURES: Feature[] = [
   {
     tab: "Integrate and launch",
     description:
-      "We connect payments, identity and the systems you already run, move your records across, and train your staff.",
+      "The hard part is rarely the new system. It is the payment gateway, the old database and the staff who need a morning of training. We plan for those from day one.",
     card: {
       label: "Integrations",
       status: { text: "Go-live ready", tone: "info" },
@@ -63,7 +63,7 @@ const FEATURES: Feature[] = [
   {
     tab: "Support and grow",
     description:
-      "After launch we host, monitor and maintain the system, and add what you need next as your organisation grows.",
+      "After go-live we host it, watch it and fix it. When you need the next thing, you call the same people who built the first.",
     card: {
       label: "Support this month",
       status: { text: "All clear", tone: "success" },
@@ -111,7 +111,7 @@ export function Features() {
           id={`${id}-heading`}
           className="max-w-[24ch] text-4xl font-medium tracking-tight text-balance sm:text-5xl"
         >
-          From first meeting to years of support
+          How a project actually goes
         </h2>
 
         <div
@@ -234,7 +234,7 @@ export function Features() {
             href="mailto:a.yusuf@purpleocean.us"
             className="rounded-sm text-sm text-(--paper)/75 hover:text-(--paper) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--paper)"
           >
-            Email the founder
+            Email A. Yusuf
           </a>
         </div>
       </div>

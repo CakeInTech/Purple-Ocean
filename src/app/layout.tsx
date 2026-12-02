@@ -8,12 +8,12 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://purpleocean.us"),
-  title: "Purple Ocean FZE · ERP, E-Government and custom software from the UAE",
+  title: "Purple Ocean FZE · Making it work, East and West",
   description:
-    "Purple Ocean FZE builds ERP, E-Government and custom software, co-develops the Edqio school platform with Daad Consulting, and sources products worldwide from its UAE base.",
+    "A UAE company that builds ERP and government software, works on the Edqio school platform with Daad Consulting, and sources and ships goods between Asia, the Gulf and East Africa.",
   openGraph: {
-    title: "Purple Ocean FZE · Technology that crosses oceans",
-    description: "ERP, E-Government, custom software and global sourcing from the UAE.",
+    title: "Purple Ocean FZE · Making it work, East and West",
+    description: "Software and trade, run from the UAE.",
     url: "https://purpleocean.us",
     siteName: "Purple Ocean FZE",
     type: "website",

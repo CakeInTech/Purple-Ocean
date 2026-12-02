@@ -55,7 +55,7 @@ export function Hero() {
     transition: { duration: 0.8, ease: EASE, delay },
   });
 
-  const headline = [["Technology", "that"], ["crosses", "oceans."]];
+  const headline = [["Making", "it", "work,"], ["East", "and", "West."]];
 
   return (
     <div
@@ -77,9 +77,9 @@ export function Hero() {
             )}
           >
             <span className="rounded-full bg-(--paper) px-2 py-0.5 text-xs font-medium text-(--ink)">
-              Product
+              Edqio
             </span>
-            Edqio, the school platform we co-develop
+            The school platform we build with Daad Consulting
           </motion.a>
 
           <h1 className="mt-8 max-w-[20ch] text-5xl font-medium tracking-tight text-balance sm:text-6xl lg:text-7xl">
@@ -110,9 +110,10 @@ export function Hero() {
             {...reveal(0.55)}
             className="mt-6 max-w-[48ch] text-base text-pretty text-(--paper)/70 sm:text-lg"
           >
-            From the UAE, Purple Ocean builds ERP, E-Government and custom
-            software for ministries, businesses and schools, and runs the
-            supply lines behind them.
+            Purple Ocean builds ERP and government software, helps schools run
+            on Edqio, and finds and ships the goods our clients need. We also
+            take on the unglamorous parts: the data migration, the training
+            day, the customs paperwork.
           </motion.p>
 
           <motion.div
@@ -120,11 +121,11 @@ export function Hero() {
             className="mt-10 flex flex-col items-center gap-6 sm:flex-row sm:gap-8"
           >
             <Button href="#contact" scheme="dark" size="lg" rounded>
-              Start a project
+              Tell us what you need
               <IconArrowRight data-icon="inline-end" aria-hidden />
             </Button>
             <Button href="#services" variant="ghost" scheme="dark" size="lg" rounded>
-              See what we build
+              What we do
             </Button>
           </motion.div>
         </div>

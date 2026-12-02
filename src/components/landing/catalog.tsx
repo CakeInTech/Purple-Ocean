@@ -44,7 +44,7 @@ const SERVICES: Service[] = [
     label: "ERP",
     mark: IconReportMoney,
     title: "ERP",
-    description: "One system for finance, purchasing, stock and people, with reports you can trust.",
+    description: "Finance, purchasing, stock and people in one place, so month-end stops being a week of spreadsheets.",
     kind: "Software",
     chips: ["Finance", "Procurement", "Inventory", "HR & payroll", "Reporting"],
     context: "Procurement · Approvals inbox",
@@ -65,7 +65,7 @@ const SERVICES: Service[] = [
     label: "E-Government",
     mark: IconBuildingBank,
     title: "E-Government",
-    description: "Public services people can use online, with every decision recorded and checked.",
+    description: "Services citizens can use from their phone, and a record that holds up when someone asks who approved what.",
     kind: "Software",
     chips: ["Citizen portals", "Licensing & permits", "Case & records", "Two-person approvals", "Audit trail"],
     context: "Ministry of Trade (sample) · Licence LIC-0418",
@@ -85,11 +85,11 @@ const SERVICES: Service[] = [
     label: "Custom software",
     mark: IconCode,
     title: "Custom software",
-    description: "Web and mobile apps built around how your team already works, then kept running.",
+    description: "Web and mobile apps shaped around how your people already work, not the other way round.",
     kind: "Software",
     chips: ["Discovery", "Web & mobile apps", "Integrations", "Hosting & support"],
     context: "Project plan · Field inspections app",
-    intro: "We map the process before writing code, and stay on once it is live.",
+    intro: "We draw the process on a whiteboard before anyone writes a line of code.",
     sample: {
       type: "steps",
       title: "Delivery steps",
@@ -108,7 +108,7 @@ const SERVICES: Service[] = [
     label: "Sourcing & logistics",
     mark: IconShip,
     title: "Sourcing & logistics",
-    description: "Vetted suppliers and coordinated shipping, connecting East to West from our UAE office.",
+    description: "We find suppliers, check them properly before you pay, and bring the goods to you through the UAE.",
     kind: "Trade",
     chips: ["Product sourcing", "Supplier vetting", "Shipping coordination", "East to West"],
     context: "Consolidated shipment CS-1042",
@@ -127,12 +127,12 @@ const SERVICES: Service[] = [
 ];
 
 const FEATURES: { icon: Icon; label: string }[] = [
-  { icon: IconRoute, label: "Process mapping first" },
+  { icon: IconRoute, label: "We map the work before the code" },
   { icon: IconUsers, label: "Two-person approvals" },
-  { icon: IconShieldLock, label: "Tamper-proof audit trail" },
-  { icon: IconPlugConnected, label: "Integrates with existing systems" },
-  { icon: IconServer, label: "Hosting and support" },
-  { icon: IconWorld, label: "Sourcing worldwide" },
+  { icon: IconShieldLock, label: "An audit trail nobody can edit" },
+  { icon: IconPlugConnected, label: "Works with what you already have" },
+  { icon: IconServer, label: "We stay after launch" },
+  { icon: IconWorld, label: "Suppliers across Asia" },
 ];
 
 export function Catalog() {
@@ -172,17 +172,18 @@ export function Catalog() {
     <Section id="services" labelledBy={`${id}-heading`} className="py-24 sm:py-32">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[2fr_3fr] lg:gap-16">
         <div className="lg:pt-6">
-          <Eyebrow>What we build</Eyebrow>
+          <Eyebrow>What we do</Eyebrow>
           <h2
             id={`${id}-heading`}
             className="mt-6 max-w-[18ch] text-4xl tracking-tight text-balance sm:text-5xl lg:text-4xl xl:text-5xl"
           >
-            Systems we build, <br className="max-sm:hidden" />
-            and the goods we move
+            Software we write, <br className="max-sm:hidden" />
+            goods we move
           </h2>
           <p className="mt-5 max-w-[44ch] text-base text-pretty text-(--paper)/60">
-            One partner for the software your organisation runs on and the supply lines it depends
-            on. We stay on after launch.
+            It&apos;s an unusual mix, we know. But the ministries and companies we work with rarely
+            have only a software problem or only a supply problem. Keeping both under one roof means
+            fewer handovers and one number to call.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href="#contact" variant="secondary" scheme="dark" size="lg" rounded>

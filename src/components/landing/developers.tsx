@@ -44,7 +44,7 @@ const CREDIT = "Edqio is a product of Daad Consulting, developed in collaboratio
 const TABS: Tab[] = [
   {
     label: "Admissions & setup",
-    description: "Guided setup, then admissions from application to enrolment.",
+    description: "Set the school up once, then take each applicant from form to first day.",
     tag: "adm",
     screen: "Admissions",
     role: "Admission officer",
@@ -62,7 +62,7 @@ const TABS: Tab[] = [
   },
   {
     label: "Fees",
-    description: "Invoices, payments and receipts, with clear balances for parents.",
+    description: "Invoices, payments and receipts, and a balance parents can actually follow.",
     tag: "fee",
     screen: "Fees",
     role: "Finance officer",
@@ -80,7 +80,7 @@ const TABS: Tab[] = [
   },
   {
     label: "School bus",
-    description: "Fleet, drivers, stops and routes. Parents follow the bus.",
+    description: "Routes, stops and drivers, and parents can watch the bus coming.",
     tag: "bus",
     screen: "School bus",
     role: "Transport",
@@ -98,7 +98,7 @@ const TABS: Tab[] = [
   },
   {
     label: "Report cards",
-    description: "Term reports with a QR code anyone can scan to verify.",
+    description: "End-of-term reports with a QR code, so anyone can check one is genuine.",
     badge: "QR",
     tag: "rpt",
     screen: "Report cards",
@@ -117,7 +117,7 @@ const TABS: Tab[] = [
   },
   {
     label: "Roles & security",
-    description: "Role-based access, a request and approve split, and an audit trail.",
+    description: "Teachers, finance and admissions each see their part. Big changes need a second signature.",
     tag: "sec",
     screen: "Roles",
     role: "Principal",
@@ -186,13 +186,13 @@ export function Developers() {
           id={`${id}-heading`}
           className="max-w-[22ch] text-4xl tracking-tight text-balance sm:text-5xl"
         >
-          Edqio: the smarter way <br className="max-sm:hidden" />
-          to run a school.
+          Edqio, for schools that have <br className="max-sm:hidden" />
+          outgrown the notebook
         </motion.h2>
         <motion.p {...reveal(0.08)} className="mt-5 max-w-[56ch] text-base text-pretty text-(--paper)/60">
-          School management for single campuses and school groups, built for how East African schools work.
-          Admissions, fees, the school bus, report cards and messaging live in one place, and parents see what
-          matters to them.
+          Plenty of schools in East Africa still run admissions, fees and the school bus on paper, WhatsApp
+          and phone calls. Edqio brings it into one place, for a single campus or a group of them, and gives
+          parents a straight answer on fees, results and where the bus is.
         </motion.p>
         <motion.p {...reveal(0.12)} className="mt-3 max-w-[64ch] text-xs text-pretty text-(--paper)/40">
           {CREDIT}
