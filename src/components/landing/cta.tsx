@@ -56,14 +56,14 @@ export function Cta() {
   return (
     <Section id="start" labelledBy={`${id}-heading`} className="py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6">
-        <div className="rounded-[20px] bg-[#141414] p-1.5 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.8)]">
+        <div className="rounded-[20px] bg-[#efebe4] p-1.5 shadow-[0_30px_80px_-30px_rgba(31,22,48,0.128)]">
           <div
             onPointerMove={onPointerMove}
             onPointerEnter={(event) => {
               if (event.pointerType === "mouse") setReveal(1);
             }}
             onPointerLeave={() => setReveal(0)}
-            className="relative isolate flex min-h-[440px] flex-col justify-between overflow-hidden rounded-[14px] bg-[#0a0a0a] p-6 shadow-[0_1px_2px_rgba(0,0,0,0.6),0_4px_12px_-2px_rgba(0,0,0,0.55),0_16px_32px_-12px_rgba(0,0,0,0.7)] sm:min-h-[480px] sm:p-10"
+            className="relative isolate flex min-h-[440px] flex-col justify-between overflow-hidden rounded-[14px] bg-[#faf8f5] p-6 shadow-[0_1px_2px_rgba(31,22,48,0.096),0_4px_12px_-2px_rgba(31,22,48,0.088),0_16px_32px_-12px_rgba(31,22,48,0.112)] sm:min-h-[480px] sm:p-10"
           >
             <PurpleLandscape className="absolute inset-0 -z-10" />
             <motion.div
@@ -78,11 +78,11 @@ export function Cta() {
             />
             <div
               aria-hidden
-              className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-t from-(--ink)/80 via-(--ink)/15 to-transparent"
+              className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-t from-[#1b0f2e]/75 via-[#1b0f2e]/15 to-transparent"
             />
             <div
               aria-hidden
-              className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-2/5 bg-linear-to-b from-(--ink)/50 to-transparent"
+              className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-2/5 bg-linear-to-b from-[#1b0f2e]/45 to-transparent"
             />
 
             <motion.a
@@ -92,7 +92,7 @@ export function Cta() {
               whileInView={{ opacity: 1, filter: "blur(0px)" }}
               viewport={{ once: true, amount: 0.5 }}
               transition={{ duration: 0.6, ease: EASE }}
-              className="flex w-fit items-center gap-2.5 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--paper)"
+              className="flex w-fit items-center gap-2.5 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
               <LogoStacked className="h-16 w-auto text-white sm:h-20" />
             </motion.a>
@@ -104,7 +104,7 @@ export function Cta() {
                 whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                 viewport={{ once: true, amount: 0.5 }}
                 transition={{ duration: 0.7, ease: EASE, delay: 0.1 }}
-                className="max-w-[16ch] text-4xl tracking-tight text-balance sm:text-5xl lg:text-6xl"
+                className="max-w-[16ch] text-4xl tracking-tight text-balance text-white sm:text-5xl lg:text-6xl"
               >
                 Got something that <br className="max-sm:hidden" />
                 needs to work?
@@ -116,11 +116,11 @@ export function Cta() {
                 transition={{ duration: 0.6, ease: EASE, delay: 0.2 }}
                 className="flex flex-wrap gap-3"
               >
-                <Button href="#contact" scheme="dark" size="lg" rounded>
+                <Button href="#contact" size="lg" rounded>
                   Start a project
                   <IconArrowRight data-icon="inline-end" aria-hidden />
                 </Button>
-                <Button href="mailto:a.yusuf@purpleocean.us" variant="secondary" scheme="dark" size="lg" rounded>
+                <Button href="mailto:a.yusuf@purpleocean.us" variant="secondary" size="lg" rounded>
                   a.yusuf@purpleocean.us
                 </Button>
               </motion.div>

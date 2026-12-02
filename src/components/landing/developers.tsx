@@ -203,7 +203,6 @@ export function Developers() {
             target="_blank"
             rel="noopener"
             variant="secondary"
-            scheme="dark"
             size="lg"
             rounded
           >
@@ -216,7 +215,6 @@ export function Developers() {
             target="_blank"
             rel="noopener"
             variant="outline"
-            scheme="dark"
             size="lg"
             rounded
           >
@@ -250,7 +248,7 @@ export function Developers() {
                 onClick={() => select(i)}
                 className="group relative w-56 shrink-0 snap-start py-5 pr-6 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--paper) md:w-auto"
               >
-                <span className="absolute inset-x-0 top-0 h-px bg-white/10" />
+                <span className="absolute inset-x-0 top-0 h-px bg-black/10" />
                 {selected && (
                   <motion.span
                     key={`${active}-${autoplay}`}
@@ -298,7 +296,7 @@ export function Developers() {
         aria-labelledby={`${id}-tab-${active}`}
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
-        className="mt-4 border-y border-white/[0.06] bg-white/[0.015] py-10 sm:py-14"
+        className="mt-4 border-y border-black/[0.06] bg-black/[0.015] py-10 sm:py-14"
       >
         <div className="mx-auto grid max-w-7xl gap-6 px-6 lg:h-[460px] lg:grid-cols-[1.15fr_1fr]">
           <ScreenCard
@@ -349,13 +347,13 @@ function Swap({
 }
 
 const INNER_SHADOW =
-  "shadow-[0_1px_2px_rgba(0,0,0,0.6),0_4px_12px_-2px_rgba(0,0,0,0.55),0_16px_32px_-12px_rgba(0,0,0,0.7)]";
+  "shadow-[0_1px_2px_rgba(31,22,48,0.096),0_4px_12px_-2px_rgba(31,22,48,0.088),0_16px_32px_-12px_rgba(31,22,48,0.112)]";
 
 function SampleTag({ className }: { className?: string }) {
   return (
     <span
       className={cn(
-        "inline-flex items-center rounded-full bg-white/[0.06] px-2 py-0.5 text-[10px] font-medium tracking-wide text-(--paper)/55 uppercase",
+        "inline-flex items-center rounded-full bg-black/[0.06] px-2 py-0.5 text-[10px] font-medium tracking-wide text-(--paper)/55 uppercase",
         className,
       )}
     >
@@ -376,12 +374,12 @@ function ScreenCard({
   onReplay: () => void;
 }) {
   return (
-    <div className="flex min-h-[340px] min-w-0 flex-col rounded-2xl bg-[#141414] p-1.5 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.8)]">
+    <div className="flex min-h-[340px] min-w-0 flex-col rounded-2xl bg-[#efebe4] p-1.5 shadow-[0_30px_80px_-30px_rgba(31,22,48,0.128)]">
       <div className="flex h-10 shrink-0 items-center justify-between gap-2 pr-1 pl-0.5">
         <div className="flex min-w-0 items-center gap-1">
-          <span className={cn("flex h-7 items-center gap-2 rounded-lg bg-[#0a0a0a] pr-3 pl-1.5", INNER_SHADOW)}>
+          <span className={cn("flex h-7 items-center gap-2 rounded-lg bg-[#faf8f5] pr-3 pl-1.5", INNER_SHADOW)}>
             <span
-              className="grid h-4 min-w-5 place-items-center rounded bg-white/[0.08] px-1 text-[9px] font-semibold text-(--paper)/70 uppercase"
+              className="grid h-4 min-w-5 place-items-center rounded bg-black/[0.08] px-1 text-[9px] font-semibold text-(--paper)/70 uppercase"
               style={MONO}
             >
               <Swap motionKey={motionKey} reduceMotion={reduceMotion}>
@@ -401,7 +399,6 @@ function ScreenCard({
           <SampleTag className="max-sm:hidden" />
           <Button
             variant="secondary"
-            scheme="dark"
             size="sm"
             onClick={onReplay}
             aria-label="Replay the parent view"
@@ -412,7 +409,7 @@ function ScreenCard({
         </div>
       </div>
 
-      <div className={cn("relative mt-1 grid min-h-0 flex-1 overflow-auto rounded-xl bg-[#0a0a0a]", INNER_SHADOW)}>
+      <div className={cn("relative mt-1 grid min-h-0 flex-1 overflow-auto rounded-xl bg-[#faf8f5]", INNER_SHADOW)}>
         <AnimatePresence initial={false}>
           <motion.div
             key={motionKey}
@@ -455,9 +452,9 @@ function ParentPanel({
   reduceMotion: boolean;
 }) {
   return (
-    <div className="flex min-h-[360px] flex-col rounded-2xl bg-[#141414] p-1.5 text-(--paper) shadow-[0_30px_80px_-30px_rgba(0,0,0,0.8)]">
-      <div className={cn("flex min-h-0 flex-1 flex-col overflow-hidden rounded-xl bg-[#0a0a0a]", INNER_SHADOW)}>
-        <div className="flex h-11 shrink-0 items-center justify-between border-b border-white/[0.06] px-4">
+    <div className="flex min-h-[360px] flex-col rounded-2xl bg-[#efebe4] p-1.5 text-(--paper) shadow-[0_30px_80px_-30px_rgba(31,22,48,0.128)]">
+      <div className={cn("flex min-h-0 flex-1 flex-col overflow-hidden rounded-xl bg-[#faf8f5]", INNER_SHADOW)}>
+        <div className="flex h-11 shrink-0 items-center justify-between border-b border-black/[0.06] px-4">
           <span className="flex items-center gap-2">
             <Swap motionKey={motionKey} reduceMotion={reduceMotion} className="text-sm font-medium">
               {view.title}
@@ -469,13 +466,13 @@ function ParentPanel({
           </Swap>
         </div>
         <div className="grid min-h-0 flex-1 place-items-center p-3">
-          <div className="flex h-full max-h-[300px] w-full max-w-[300px] flex-col overflow-hidden rounded-[22px] bg-white/[0.025] ring-1 ring-white/[0.08]">
+          <div className="flex h-full max-h-[300px] w-full max-w-[300px] flex-col overflow-hidden rounded-[22px] bg-black/[0.025] ring-1 ring-black/[0.08]">
             <div className="flex shrink-0 items-center justify-between px-4 pt-2.5 pb-2 text-[11px] text-(--paper)/45">
               <span className="flex items-center gap-1.5">
                 <IconSchool className="size-3.5" stroke={1.75} aria-hidden />
                 Edqio Parent
               </span>
-              <span className="h-1 w-10 rounded-full bg-white/10" aria-hidden />
+              <span className="h-1 w-10 rounded-full bg-black/10" aria-hidden />
               <span>Amina H.</span>
             </div>
             <div className="grid min-h-0 flex-1">
@@ -519,7 +516,7 @@ function ParentPanel({
 function StatusDot({ on, children }: { on: boolean; children: ReactNode }) {
   return (
     <span className="flex items-center gap-1.5 text-xs text-(--paper)/50">
-      <span className={cn("size-1.5 rounded-full", on ? "bg-(--brand)" : "bg-white/25")} />
+      <span className={cn("size-1.5 rounded-full", on ? "bg-(--brand)" : "bg-black/25")} />
       {children}
     </span>
   );
@@ -553,7 +550,7 @@ function CheckBadge({ done, reduceMotion, delay }: { done: boolean; reduceMotion
 
 function Bar({ value, reduceMotion, delay }: { value: number; reduceMotion: boolean; delay: number }) {
   return (
-    <span className="block h-1.5 overflow-hidden rounded-full bg-white/[0.08]">
+    <span className="block h-1.5 overflow-hidden rounded-full bg-black/[0.08]">
       <motion.span
         className="block h-full origin-left rounded-full bg-(--brand)"
         style={{ width: `${value}%` }}
@@ -596,7 +593,7 @@ function SetupScreen({ reduceMotion }: BodyProps) {
       <div className="mt-2">
         <Bar value={(done / SETUP.length) * 100} reduceMotion={reduceMotion} delay={0.2} />
       </div>
-      <ul className="mt-3 divide-y divide-white/[0.05]">
+      <ul className="mt-3 divide-y divide-black/[0.05]">
         {SETUP.map((step, i) => (
           <motion.li key={step.label} {...rowMotion(reduceMotion, i)} className="flex items-center gap-2.5 py-2">
             <CheckBadge done={step.done} reduceMotion={reduceMotion} delay={0.3 + i * 0.06} />
@@ -615,7 +612,7 @@ function SetupScreen({ reduceMotion }: BodyProps) {
           <motion.div
             key={label}
             {...rowMotion(reduceMotion, i + SETUP.length)}
-            className="rounded-lg bg-white/[0.03] px-2.5 py-2 ring-1 ring-white/[0.05]"
+            className="rounded-lg bg-black/[0.03] px-2.5 py-2 ring-1 ring-black/[0.05]"
           >
             <div className="text-[11px] text-(--paper)/45">{label}</div>
             <div className="text-base font-semibold text-(--paper)/90 tabular-nums">{count}</div>
@@ -646,7 +643,7 @@ function ParentAdmission({ reduceMotion }: BodyProps) {
           </motion.li>
         ))}
       </ol>
-      <p className="mt-4 rounded-lg bg-white/[0.04] px-3 py-2 text-xs text-(--paper)/60">
+      <p className="mt-4 rounded-lg bg-black/[0.04] px-3 py-2 text-xs text-(--paper)/60">
         You will get a message here when the offer is ready.
       </p>
     </div>
@@ -679,7 +676,7 @@ function FeesScreen({ reduceMotion }: BodyProps) {
         <span className="font-medium text-(--paper)/85">Term 2 balances</span>
         <span className="text-xs text-(--paper)/45">Amounts in KES</span>
       </div>
-      <div className={cn(cols, "border-b border-white/[0.06] py-2.5 text-xs text-(--paper)/45")}>
+      <div className={cn(cols, "border-b border-black/[0.06] py-2.5 text-xs text-(--paper)/45")}>
         <span>Student</span>
         <span>Class</span>
         <span className="text-right">Invoiced</span>
@@ -691,7 +688,7 @@ function FeesScreen({ reduceMotion }: BodyProps) {
         <motion.div
           key={row.student}
           {...rowMotion(reduceMotion, i)}
-          className={cn(cols, "border-b border-white/[0.05] py-3 last:border-0")}
+          className={cn(cols, "border-b border-black/[0.05] py-3 last:border-0")}
         >
           <span className="truncate text-(--paper)/85">{row.student}</span>
           <span className="text-xs text-(--paper)/50" style={MONO}>
@@ -732,7 +729,7 @@ function ParentFees({ reduceMotion }: BodyProps) {
           </motion.div>
         ))}
       </dl>
-      <div className="mt-3 flex items-center gap-2 rounded-lg bg-white/[0.04] px-3 py-2 text-xs text-(--paper)/65">
+      <div className="mt-3 flex items-center gap-2 rounded-lg bg-black/[0.04] px-3 py-2 text-xs text-(--paper)/65">
         <IconReceipt className="size-4 shrink-0 text-(--brand)" stroke={1.75} aria-hidden />
         Receipt for last payment is ready
       </div>
@@ -772,7 +769,7 @@ function BusScreen({ reduceMotion }: BodyProps) {
         <span className="text-xs text-(--paper)/45">Driver assigned</span>
       </div>
       <ol className="relative mt-4 ml-1.5">
-        <span className="absolute top-2 bottom-2 left-[5px] w-px bg-white/10" aria-hidden />
+        <span className="absolute top-2 bottom-2 left-[5px] w-px bg-black/10" aria-hidden />
         <motion.span
           aria-hidden
           className="absolute top-2 left-[5px] w-px origin-top bg-(--brand)"
@@ -785,10 +782,10 @@ function BusScreen({ reduceMotion }: BodyProps) {
           <motion.li key={stop.name} {...rowMotion(reduceMotion, i)} className="relative flex items-center gap-3 py-2">
             <span
               className={cn(
-                "relative z-10 size-[11px] shrink-0 rounded-full ring-2 ring-[#0a0a0a]",
+                "relative z-10 size-[11px] shrink-0 rounded-full ring-2 ring-[#faf8f5]",
                 stop.state === "done" && "bg-(--brand)",
                 stop.state === "current" && "bg-(--brand) shadow-[0_0_0_4px_color-mix(in_oklab,var(--brand)_25%,transparent)]",
-                (stop.state === "next" || stop.state === "later") && "bg-white/20",
+                (stop.state === "next" || stop.state === "later") && "bg-black/20",
               )}
             />
             <span className={cn("min-w-0 flex-1 truncate", stop.state === "later" ? "text-(--paper)/50" : "text-(--paper)/85")}>
@@ -820,7 +817,7 @@ function ParentBus({ reduceMotion }: BodyProps) {
       <div className="text-[11px] text-(--paper)/45">Morning route B · Bus 3</div>
       <div className="mt-0.5 text-2xl font-semibold tracking-tight">Bus is 2 stops away</div>
       <div className="relative mt-6 h-8" aria-hidden>
-        <span className="absolute inset-x-1 top-1/2 h-px -translate-y-1/2 bg-white/10" />
+        <span className="absolute inset-x-1 top-1/2 h-px -translate-y-1/2 bg-black/10" />
         <motion.span
           className="absolute top-1/2 left-1 h-px origin-left -translate-y-1/2 bg-(--brand)"
           style={{ width: "calc(50% - 4px)" }}
@@ -833,7 +830,7 @@ function ParentBus({ reduceMotion }: BodyProps) {
             key={i}
             className={cn(
               "absolute top-1/2 size-2 -translate-x-1/2 -translate-y-1/2 rounded-full",
-              i <= 2 ? "bg-(--brand)" : "bg-white/25",
+              i <= 2 ? "bg-(--brand)" : "bg-black/25",
             )}
             style={{ left: `calc(4px + ${(i / (PARENT_STOPS - 1)) * 100}% - ${(i / (PARENT_STOPS - 1)) * 8}px)` }}
           />
@@ -846,7 +843,7 @@ function ParentBus({ reduceMotion }: BodyProps) {
         >
           <IconBus className="size-4" stroke={2} />
         </motion.span>
-        <span className="absolute top-1/2 right-0 grid size-6 translate-x-1/4 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-(--paper)/80">
+        <span className="absolute top-1/2 right-0 grid size-6 translate-x-1/4 -translate-y-1/2 place-items-center rounded-full bg-black/10 text-(--paper)/80">
           <IconMapPin className="size-3.5" stroke={2} />
         </span>
       </div>
@@ -854,7 +851,7 @@ function ParentBus({ reduceMotion }: BodyProps) {
         <span>Market Junction</span>
         <span>Park Lane</span>
       </div>
-      <div className="mt-4 rounded-lg bg-white/[0.04] px-3 py-2 text-xs text-(--paper)/65">
+      <div className="mt-4 rounded-lg bg-black/[0.04] px-3 py-2 text-xs text-(--paper)/65">
         We will let you know when the bus is one stop away.
       </div>
     </div>
@@ -927,7 +924,7 @@ function ReportScreen({ reduceMotion }: BodyProps) {
           <span className="text-[10px] text-(--paper)/45">Scan to verify</span>
         </div>
       </div>
-      <div className="mt-3 grid grid-cols-[1fr_1.2fr_2.5rem_2rem] items-center gap-x-3 border-b border-white/[0.06] py-2 text-xs text-(--paper)/45">
+      <div className="mt-3 grid grid-cols-[1fr_1.2fr_2.5rem_2rem] items-center gap-x-3 border-b border-black/[0.06] py-2 text-xs text-(--paper)/45">
         <span>Subject</span>
         <span>Score</span>
         <span className="text-right">%</span>
@@ -937,7 +934,7 @@ function ReportScreen({ reduceMotion }: BodyProps) {
         <motion.div
           key={subject}
           {...rowMotion(reduceMotion, i)}
-          className="grid grid-cols-[1fr_1.2fr_2.5rem_2rem] items-center gap-x-3 border-b border-white/[0.05] py-2.5 last:border-0"
+          className="grid grid-cols-[1fr_1.2fr_2.5rem_2rem] items-center gap-x-3 border-b border-black/[0.05] py-2.5 last:border-0"
         >
           <span className="truncate text-(--paper)/80">{subject}</span>
           <Bar value={score} reduceMotion={reduceMotion} delay={0.3 + i * 0.08} />
@@ -946,7 +943,7 @@ function ReportScreen({ reduceMotion }: BodyProps) {
         </motion.div>
       ))}
       <div className="mt-3 flex flex-wrap items-center gap-2 text-[11px]">
-        <span className="flex items-center gap-1 rounded-full bg-white/[0.06] px-2 py-0.5 text-(--paper)/65">
+        <span className="flex items-center gap-1 rounded-full bg-black/[0.06] px-2 py-0.5 text-(--paper)/65">
           <IconCheck className="size-3" stroke={2.5} aria-hidden />
           Submitted by class teacher
         </span>
@@ -1001,7 +998,7 @@ function RolesScreen({ reduceMotion }: BodyProps) {
         <span className="font-medium text-(--paper)/85">Role permissions</span>
         <span className="text-xs text-(--paper)/45">Changes need approval</span>
       </div>
-      <div className={cn(cols, "border-b border-white/[0.06] py-2 text-[10px] text-(--paper)/45")}>
+      <div className={cn(cols, "border-b border-black/[0.06] py-2 text-[10px] text-(--paper)/45")}>
         <span className="text-xs">Permission</span>
         {ROLES.map((role) => (
           <span key={role} className="truncate text-center">
@@ -1013,7 +1010,7 @@ function RolesScreen({ reduceMotion }: BodyProps) {
         <motion.div
           key={label}
           {...rowMotion(reduceMotion, i)}
-          className={cn(cols, "border-b border-white/[0.05] py-2 last:border-0")}
+          className={cn(cols, "border-b border-black/[0.05] py-2 last:border-0")}
         >
           <span className="truncate text-xs text-(--paper)/80">{label}</span>
           {allowed.map((on, r) => (
@@ -1024,7 +1021,7 @@ function RolesScreen({ reduceMotion }: BodyProps) {
                   <span className="sr-only">{ROLES[r]}: allowed</span>
                 </span>
               ) : (
-                <span className="size-1 rounded-full bg-white/15">
+                <span className="size-1 rounded-full bg-black/15">
                   <span className="sr-only">{ROLES[r]}: not allowed</span>
                 </span>
               )}
@@ -1032,7 +1029,7 @@ function RolesScreen({ reduceMotion }: BodyProps) {
           ))}
         </motion.div>
       ))}
-      <div className="mt-3 rounded-lg bg-white/[0.03] p-2.5 text-xs ring-1 ring-white/[0.05]">
+      <div className="mt-3 rounded-lg bg-black/[0.03] p-2.5 text-xs ring-1 ring-black/[0.05]">
         <div className="text-(--paper)/45">Audit trail</div>
         <ul className="mt-1.5 space-y-1 text-(--paper)/70" style={MONO}>
           <li className="truncate">09:41 Finance officer requested a fee waiver</li>

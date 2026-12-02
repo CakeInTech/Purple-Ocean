@@ -36,7 +36,7 @@ import {
   type ReactNode,
 } from "react";
 import { cn } from "@/lib/utils";
-import { Button, EASE, Section } from "@/components/landing/ui";
+import { Button, EASE, Eyebrow, Section } from "@/components/landing/ui";
 
 type Kind = "records" | "access" | "approvals" | "integrations";
 type DestId = "portal" | "finance" | "audit" | "notify";
@@ -47,7 +47,7 @@ const STAGE = { w: 1520, h: 560 };
 const BRAND = "var(--brand)";
 const LANES = [16, 192, 368, 544];
 const DASHED_GRID = `url("data:image/svg+xml,${encodeURIComponent(
-  '<svg xmlns="http://www.w3.org/2000/svg" width="104" height="104"><g fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1" stroke-dasharray="4 4"><path d="M0.5 0V104"/><path d="M0 0.5H104"/></g></svg>',
+  '<svg xmlns="http://www.w3.org/2000/svg" width="104" height="104"><g fill="none" stroke="rgba(0,0,0,0.07)" stroke-width="1" stroke-dasharray="4 4"><path d="M0.5 0V104"/><path d="M0 0.5H104"/></g></svg>',
 )}")`;
 const TARGET_ROW = 56;
 const NODE_W = 232;
@@ -101,7 +101,7 @@ const SOURCES: Source[] = [
         {["Finance", "Licensing", "Front desk"].map((team) => (
           <span
             key={team}
-            className="rounded-md bg-white/5 px-1.5 py-0.5 text-[11px] text-(--paper)/70 ring-1 ring-white/5"
+            className="rounded-md bg-black/5 px-1.5 py-0.5 text-[11px] text-(--paper)/70 ring-1 ring-black/5"
           >
             {team}
           </span>
@@ -114,7 +114,7 @@ const SOURCES: Source[] = [
     title: "Approval rules",
     icon: IconListCheck,
     content: (
-      <p className="rounded-lg bg-black/25 px-3 py-1.5 text-xs/5 text-(--paper)/70 ring-1 ring-white/5">
+      <p className="rounded-lg bg-black/[0.04] px-3 py-1.5 text-xs/5 text-(--paper)/70 ring-1 ring-black/5">
         One person requests. A second approves.
       </p>
     ),
@@ -367,9 +367,10 @@ export function Workflows() {
       <div className="mx-auto max-w-6xl px-6">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div>
+            <Eyebrow>IT solutions</Eyebrow>
             <h2
               id={`${id}-heading`}
-              className="max-w-[20ch] text-4xl font-medium tracking-tight text-balance sm:text-5xl"
+              className="mt-6 max-w-[20ch] text-4xl font-medium tracking-tight text-balance sm:text-5xl"
             >
               Your old systems come with you
             </h2>
@@ -382,7 +383,6 @@ export function Workflows() {
           <div className="flex items-center gap-2">
             <Button
               variant="ghost"
-              scheme="dark"
               rounded
               disabled={connected === DEFAULT_CONNECTED && positions === INITIAL_POSITIONS}
               onClick={() => {
@@ -395,7 +395,6 @@ export function Workflows() {
             </Button>
             <Button
               variant="outline"
-              scheme="dark"
               rounded
               disabled={ready}
               onClick={() => INPUTS.forEach((kind) => connect(kind))}
@@ -434,7 +433,7 @@ export function Workflows() {
           {LANES.map((y) => (
             <span
               key={y}
-              className="absolute inset-x-0 h-px bg-white/[0.08]"
+              className="absolute inset-x-0 h-px bg-black/[0.08]"
               style={{ top: y * scale }}
             />
           ))}
@@ -483,8 +482,8 @@ export function Workflows() {
                     <path
                       key={dest.id}
                       d={cable(from, to)}
-                      stroke="white"
-                      strokeOpacity={0.12}
+                      stroke="#17131f"
+                      strokeOpacity={0.18}
                       strokeWidth={1.5}
                       strokeDasharray="3 6"
                       strokeLinecap="round"
@@ -496,12 +495,12 @@ export function Workflows() {
                   <>
                     <path
                       d={cable(outputPoint(positions[dragSource.kind]), { x: drag.x, y: drag.y })}
-                      stroke="white"
+                      stroke="#17131f"
                       strokeWidth={2.5}
                       strokeLinecap="round"
                       fill="none"
                     />
-                    <circle cx={drag.x} cy={drag.y} r={4} fill="white" />
+                    <circle cx={drag.x} cy={drag.y} r={4} fill="#17131f" />
                     {hover?.valid && (
                       <Spark
                         from={{ x: drag.x, y: drag.y }}
@@ -561,7 +560,7 @@ export function Workflows() {
                     <span
                       className={cn(
                         "size-1.5 rounded-full transition-colors duration-300",
-                        ready ? "bg-(--brand) shadow-[0_0_8px_var(--brand)]" : "bg-white/25",
+                        ready ? "bg-(--brand) shadow-[0_0_8px_var(--brand)]" : "bg-black/25",
                       )}
                     />
                     {ready ? "Live" : "Waiting for platform"}
@@ -697,9 +696,9 @@ function MobileWorkflow({
                 type="button"
                 aria-pressed={on}
                 onClick={() => onToggle(source.kind)}
-                className="flex w-full items-center gap-3 rounded-xl bg-[#171717] p-3 text-left shadow-[0_0_0_1px_rgba(255,255,255,0.07),0_12px_32px_-12px_rgba(0,0,0,0.7)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--paper)"
+                className="flex w-full items-center gap-3 rounded-xl bg-[#ffffff] p-3 text-left shadow-[0_0_0_1px_rgba(0,0,0,0.07),0_12px_32px_-12px_rgba(31,22,48,0.112)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--paper)"
               >
-                <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-white/5 text-(--paper)/70">
+                <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-black/5 text-(--paper)/70">
                   <source.icon className="size-5" stroke={1.75} aria-hidden />
                 </span>
                 <span className="min-w-0 flex-1">
@@ -709,13 +708,13 @@ function MobileWorkflow({
                 <span
                   className={cn(
                     "flex h-8 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm transition-colors duration-200",
-                    on ? "bg-white/[0.06] text-(--paper)" : "text-(--paper)/45 ring-1 ring-white/10",
+                    on ? "bg-black/[0.06] text-(--paper)" : "text-(--paper)/45 ring-1 ring-black/10",
                   )}
                 >
                   <motion.span
                     className="size-2 rounded-full"
                     animate={{
-                      backgroundColor: on ? color : "rgba(255,255,255,0.25)",
+                      backgroundColor: on ? color : "rgba(0,0,0,0.25)",
                       boxShadow: on ? `0 0 8px ${color}` : "0 0 0px transparent",
                       scale: pulse?.kind === source.kind && !reduceMotion ? [1, 1.8, 1] : 1,
                     }}
@@ -731,7 +730,7 @@ function MobileWorkflow({
 
       <Connector active={connected.length > 0} />
 
-      <div className="rounded-2xl bg-[#141414] p-1.5 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.8)]">
+      <div className="rounded-2xl bg-[#efebe4] p-1.5 shadow-[0_30px_80px_-30px_rgba(31,22,48,0.128)]">
         <div className="flex h-10 items-center gap-2 px-2.5 text-sm">
           <IconStack2 className="size-4 text-(--paper)/60" stroke={1.75} aria-hidden />
           <span className="font-medium">Your platform</span>
@@ -739,7 +738,7 @@ function MobileWorkflow({
         </div>
         <ul
           role="list"
-          className="rounded-xl bg-[#0a0a0a] p-2 shadow-[0_1px_2px_rgba(0,0,0,0.6),0_4px_12px_-2px_rgba(0,0,0,0.55),0_16px_32px_-12px_rgba(0,0,0,0.7)]"
+          className="rounded-xl bg-[#faf8f5] p-2 shadow-[0_1px_2px_rgba(31,22,48,0.096),0_4px_12px_-2px_rgba(31,22,48,0.088),0_16px_32px_-12px_rgba(31,22,48,0.112)]"
         >
           {INPUTS.map((kind) => {
             const on = connected.includes(kind);
@@ -747,7 +746,7 @@ function MobileWorkflow({
               <li key={kind} className="flex h-11 items-center gap-3 px-2 text-sm">
                 <span
                   className="size-2 shrink-0 rounded-full transition-colors duration-300"
-                  style={{ backgroundColor: on ? COLORS[kind] : "rgba(255,255,255,0.2)" }}
+                  style={{ backgroundColor: on ? COLORS[kind] : "rgba(0,0,0,0.2)" }}
                 />
                 <span className={cn("flex-1", on ? "text-(--paper)" : "text-(--paper)/45")}>{INPUT_LABELS[kind]}</span>
                 <AnimatePresence initial={false}>
@@ -771,7 +770,7 @@ function MobileWorkflow({
             <span
               className={cn(
                 "size-1.5 rounded-full transition-colors duration-300",
-                ready ? "bg-(--brand) shadow-[0_0_8px_var(--brand)]" : "bg-white/25",
+                ready ? "bg-(--brand) shadow-[0_0_8px_var(--brand)]" : "bg-black/25",
               )}
             />
             {ready ? "Ready to go live" : `Awaiting inputs · ${connected.length}/${INPUTS.length}`}
@@ -786,7 +785,7 @@ function MobileWorkflow({
           <li
             key={dest.id}
             className={cn(
-              "rounded-xl bg-[#171717] p-3 shadow-[0_0_0_1px_rgba(255,255,255,0.07),0_12px_32px_-12px_rgba(0,0,0,0.7)] transition-opacity duration-300",
+              "rounded-xl bg-[#ffffff] p-3 shadow-[0_0_0_1px_rgba(0,0,0,0.07),0_12px_32px_-12px_rgba(31,22,48,0.112)] transition-opacity duration-300",
               !ready && "opacity-55",
             )}
           >
@@ -796,7 +795,7 @@ function MobileWorkflow({
               <span
                 className={cn(
                   "size-1.5 shrink-0 rounded-full transition-colors duration-300",
-                  ready ? "bg-(--brand) shadow-[0_0_8px_var(--brand)]" : "bg-white/25",
+                  ready ? "bg-(--brand) shadow-[0_0_8px_var(--brand)]" : "bg-black/25",
                 )}
               />
               {ready ? "Live" : "Waiting"}
@@ -814,7 +813,7 @@ function Connector({ active }: { active: boolean }) {
       <span
         className={cn(
           "h-8 w-px transition-colors duration-300",
-          active ? "bg-(--brand) shadow-[0_0_8px_var(--brand)]" : "bg-[repeating-linear-gradient(to_bottom,rgba(255,255,255,0.2)_0_3px,transparent_3px_7px)]",
+          active ? "bg-(--brand) shadow-[0_0_8px_var(--brand)]" : "bg-[repeating-linear-gradient(to_bottom,rgba(0,0,0,0.2)_0_3px,transparent_3px_7px)]",
         )}
       />
     </div>
@@ -1000,7 +999,7 @@ function Dot({
       style={{
         backgroundColor: invalid ? undefined : color,
         boxShadow: ring
-          ? `0 0 0 3px var(--ink-2), 0 0 0 5px ${ringColor ?? color ?? "white"}`
+          ? `0 0 0 3px var(--ink-2), 0 0 0 5px ${ringColor ?? color ?? "#17131f"}`
           : color
             ? `0 0 0 3px var(--ink-2), 0 0 12px 1px ${color}`
             : undefined,
@@ -1017,8 +1016,8 @@ type MoveHandlers = {
   onKeyDown: (event: ReactKeyboardEvent<HTMLElement>) => void;
 };
 
-const LIFT = "0 0 0 1px rgba(255,255,255,0.14), 0 28px 56px -16px rgba(0,0,0,0.85)";
-const REST = "0 0 0 1px rgba(255,255,255,0.07), 0 12px 32px -12px rgba(0,0,0,0.7)";
+const LIFT = "0 0 0 1px rgba(0,0,0,0.14), 0 28px 56px -16px rgba(31,22,48,0.136)";
+const REST = "0 0 0 1px rgba(0,0,0,0.07), 0 12px 32px -12px rgba(31,22,48,0.112)";
 
 function MoveHeader({
   title,
@@ -1079,7 +1078,7 @@ function NodeCard({
 }) {
   return (
     <motion.div
-      className="absolute rounded-2xl bg-[#171717]"
+      className="absolute rounded-2xl bg-[#ffffff]"
       style={{ left: position.x, top: position.y, width: NODE_W, zIndex: moving ? 10 : undefined }}
       initial={false}
       animate={{ boxShadow: moving ? LIFT : REST, opacity: dim ? 0.55 : 1 }}
@@ -1153,7 +1152,7 @@ function TargetCard({
           </motion.div>
         )}
       </AnimatePresence>
-      <div ref={scope} className="relative rounded-2xl bg-[#141414] p-1.5">
+      <div ref={scope} className="relative rounded-2xl bg-[#efebe4] p-1.5">
         <MoveHeader
           title="Your platform"
           icon={IconStack2}
@@ -1163,7 +1162,7 @@ function TargetCard({
         >
           <span className="ml-1 text-xs text-(--paper)/40">one build</span>
         </MoveHeader>
-        <div className="relative isolate overflow-hidden rounded-xl bg-[#0a0a0a] shadow-[0_1px_2px_rgba(0,0,0,0.6),0_4px_12px_-2px_rgba(0,0,0,0.55),0_16px_32px_-12px_rgba(0,0,0,0.7)]">
+        <div className="relative isolate overflow-hidden rounded-xl bg-[#faf8f5] shadow-[0_1px_2px_rgba(31,22,48,0.096),0_4px_12px_-2px_rgba(31,22,48,0.088),0_16px_32px_-12px_rgba(31,22,48,0.112)]">
         {pulse && (
           <BackgroundGlow key={pulse.n} color={COLORS[pulse.kind]} reduceMotion={reduceMotion} />
         )}

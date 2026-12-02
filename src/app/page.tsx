@@ -10,7 +10,7 @@ import { Footer } from "@/components/landing/footer";
 
 export default function Home() {
   return (
-    <div className="w-full bg-[#0a0a0a]">
+    <div className="w-full bg-[#faf8f5]">
       <main>
         <Hero />
         <Catalog />

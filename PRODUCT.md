@@ -21,11 +21,11 @@ Four audiences, all confirmed by the owner:
 
 ## Product Purpose
 
-purpleocean.us is the corporate site of Purple Ocean FZE, a UAE free-zone company. It must establish Purple Ocean first as a **technology company** (ERP, E-Gov, custom solutions, and the Edqio product) and secondarily as a trading and sourcing partner. Success: a qualified visitor from any of the four audiences understands what Purple Ocean does for them and contacts the company.
+purpleocean.us is the corporate site of Purple Ocean FZE, a UAE free-zone company. Purple Ocean is a **General Trading and IT Solutions** company, and the site must say so plainly and often: general trading (sourcing, supplier vetting, shipping goods East to West) and IT solutions (ERP, E-Gov, custom software, and the Edqio product). Success: a qualified visitor from any of the four audiences understands what Purple Ocean does for them and contacts the company.
 
 ## Positioning
 
-A UAE-based company that connects East to West: it builds and delivers enterprise and government software (ERP, E-Gov, custom systems), co-develops a real shipping product for schools (Edqio), and also runs global product sourcing and trade logistics. Few technology vendors also operate a trading network; few traders ship their own software.
+A UAE-based general trading and IT solutions company that connects East to West: it builds and delivers enterprise and government software (ERP, E-Gov, custom systems), co-develops a real shipping product for schools (Edqio), and also runs global product sourcing and trade logistics. Few technology vendors also operate a trading network; few traders ship their own software.
 
 ## Operating Context
 
@@ -51,7 +51,7 @@ A UAE-based company that connects East to West: it builds and delivers enterpris
 
 ## Product Principles
 
-1. Lead with technology delivery; trade is the network that makes it global.
+1. Name both lines of business in so many words: General Trading and IT Solutions.
 2. Every claim must be traceable to real copy or a real product (Edqio).
 3. Each audience should find its own path within one scroll.
 4. Contact is the conversion; keep it one step away everywhere.

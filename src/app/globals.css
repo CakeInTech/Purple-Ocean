@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Purple Ocean: Aceternity Pro "Inference" look, neutral ink with a purple accent.
+/* Purple Ocean: Aceternity Pro "Inference" look, light warm paper with a purple accent; light only, no dark mode.
    Section colours come from TOKENS in src/components/landing/ui.tsx. */
 @theme {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -10,19 +10,19 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background: #0a0a0a;
-    color-scheme: dark;
+    background: #faf8f5;
+    color-scheme: light;
   }
 
   body {
     font-family: var(--font-sans);
-    background: #0a0a0a;
-    color: #f2efe9;
+    background: #faf8f5;
+    color: #17131f;
   }
 
   ::selection {
-    background: #a970ff;
-    color: #0a0a0a;
+    background: #7a42ee;
+    color: #ffffff;
   }
 
   @media (prefers-reduced-motion: reduce) {

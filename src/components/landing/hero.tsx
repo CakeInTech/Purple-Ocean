@@ -24,7 +24,7 @@ import { PurpleLandscape } from "@/components/landing/purple-landscape";
 const NAV_LINKS = [
   { href: "#services", label: "Services" },
   { href: "#how-we-build", label: "How we build" },
-  { href: "#network", label: "Network" },
+  { href: "#network", label: "Trading" },
   { href: "#edqio", label: "Edqio" },
   { href: "#leadership", label: "Leadership" },
 ];
@@ -61,7 +61,7 @@ export function Hero() {
   return (
     <div
       style={TOKENS}
-      className="relative isolate min-h-dvh overflow-x-clip bg-(--ink) text-(--paper) scheme-only-dark"
+      className="relative isolate min-h-dvh overflow-x-clip bg-(--ink) text-(--paper) scheme-only-light"
     >
       <SiteHeader />
 
@@ -73,7 +73,7 @@ export function Hero() {
             {...reveal(0)}
             href="#edqio"
             className={cn(
-              "inline-flex items-center gap-2 rounded-full bg-white/5 py-1 pr-3 pl-1 text-sm text-(--paper)/80 inset-ring inset-ring-white/10 backdrop-blur-sm hover:bg-white/10",
+              "inline-flex items-center gap-2 rounded-full bg-black/5 py-1 pr-3 pl-1 text-sm text-(--paper)/80 inset-ring inset-ring-black/10 backdrop-blur-sm hover:bg-black/10",
               focusRing,
             )}
           >
@@ -111,21 +111,22 @@ export function Hero() {
             {...reveal(0.55)}
             className="mt-6 max-w-[48ch] text-base text-pretty text-(--paper)/70 sm:text-lg"
           >
-            Purple Ocean builds ERP and government software, helps schools run
-            on Edqio, and finds and ships the goods our clients need. We also
-            take on the unglamorous parts: the data migration, the training
-            day, the customs paperwork.
+            Purple Ocean FZE is a general trading and IT solutions company
+            based in the UAE. We source and ship the goods our clients need,
+            and we build ERP, government and custom software, including Edqio
+            for schools. We also take on the unglamorous parts: the customs
+            paperwork, the data migration, the training day.
           </motion.p>
 
           <motion.div
             {...reveal(0.65)}
             className="mt-10 flex flex-col items-center gap-6 sm:flex-row sm:gap-8"
           >
-            <Button href="#contact" scheme="dark" size="lg" rounded>
+            <Button href="#contact" size="lg" rounded>
               Tell us what you need
               <IconArrowRight data-icon="inline-end" aria-hidden />
             </Button>
-            <Button href="#services" variant="ghost" scheme="dark" size="lg" rounded>
+            <Button href="#services" variant="ghost" size="lg" rounded>
               What we do
             </Button>
           </motion.div>
@@ -181,7 +182,7 @@ function Landscape({
         <PurpleLandscape className="size-full" />
       </motion.div>
       <div className="absolute inset-0 bg-(--ink)/35" />
-      <div className="absolute inset-x-0 top-0 h-[58%] bg-linear-to-b from-(--dusk) via-(--ink-2)/90 to-transparent" />
+      <div className="absolute inset-x-0 top-0 h-[72%] bg-linear-to-b from-(--ink) from-35% via-(--ink)/80 via-60% to-transparent" />
       <div className="absolute inset-x-0 bottom-0 h-48 bg-linear-to-t from-(--ink) via-(--ink)/70 to-transparent" />
     </div>
   );
@@ -194,7 +195,7 @@ function SiteHeader() {
     <motion.header
       initial={false}
       animate={{
-        backgroundColor: open ? "rgba(10, 10, 10, 0.78)" : "rgba(10, 10, 10, 0)",
+        backgroundColor: open ? "rgba(250, 248, 245, 0.88)" : "rgba(250, 248, 245, 0)",
       }}
       transition={{ duration: 0.25 }}
       className={cn(
@@ -231,17 +232,16 @@ function SiteHeader() {
         </ul>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <Button href="https://www.edqio.com" variant="ghost" scheme="dark" rounded>
+          <Button href="https://www.edqio.com" variant="ghost" rounded>
             Edqio
           </Button>
-          <Button href="#contact" variant="secondary" scheme="dark" rounded>
+          <Button href="#contact" variant="secondary" rounded>
             Start a project
           </Button>
         </div>
 
         <Button
           variant="ghost"
-          scheme="dark"
           size="icon-lg"
           rounded
           aria-expanded={open}
@@ -268,7 +268,7 @@ function SiteHeader() {
             transition={{ duration: 0.2, ease: EASE }}
             className="px-6 pb-6 lg:hidden"
           >
-            <ul role="list" className="flex flex-col border-t border-white/10 pt-4">
+            <ul role="list" className="flex flex-col border-t border-black/10 pt-4">
               {NAV_LINKS.map((link) => (
                 <li key={link.href}>
                   <a
@@ -285,10 +285,10 @@ function SiteHeader() {
               ))}
             </ul>
             <div className="mt-4 flex gap-3">
-              <Button href="https://www.edqio.com" variant="outline" scheme="dark" size="lg" rounded className="flex-1">
+              <Button href="https://www.edqio.com" variant="outline" size="lg" rounded className="flex-1">
                 Edqio
               </Button>
-              <Button href="#contact" variant="secondary" scheme="dark" size="lg" rounded className="flex-1" onClick={() => setOpen(false)}>
+              <Button href="#contact" variant="secondary" size="lg" rounded className="flex-1" onClick={() => setOpen(false)}>
                 Start a project
               </Button>
             </div>

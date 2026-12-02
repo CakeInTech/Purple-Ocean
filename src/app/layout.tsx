@@ -8,12 +8,12 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://purpleocean.us"),
-  title: "Purple Ocean FZE · Making it work, East and West",
+  title: "Purple Ocean FZE · General Trading & IT Solutions",
   description:
-    "A UAE company that builds ERP and government software, works on the Edqio school platform with Daad Consulting, and sources and ships goods between Asia, the Gulf and East Africa.",
+    "Purple Ocean FZE is a UAE general trading and IT solutions company. We source and ship goods between Asia, the Gulf and East Africa, and build ERP, E-Government and custom software, including the Edqio school platform with Daad Consulting.",
   openGraph: {
-    title: "Purple Ocean FZE · Making it work, East and West",
-    description: "Software and trade, run from the UAE.",
+    title: "Purple Ocean FZE · General Trading & IT Solutions",
+    description: "General trading and IT solutions, run from the UAE.",
     url: "https://purpleocean.us",
     siteName: "Purple Ocean FZE",
     type: "website",
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0a0a0a",
-  colorScheme: "dark",
+  themeColor: "#faf8f5",
+  colorScheme: "light",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -116,7 +116,7 @@ export function Features() {
 
         <div
           aria-hidden
-          className="relative mt-12 aspect-[4/5] overflow-hidden rounded-2xl bg-(--ink-2) outline-1 -outline-offset-1 outline-white/10 sm:mt-16 sm:aspect-[16/9] lg:aspect-[12/5]"
+          className="relative mt-12 aspect-[4/5] overflow-hidden rounded-2xl bg-(--ink-2) outline-1 -outline-offset-1 outline-black/10 sm:mt-16 sm:aspect-[16/9] lg:aspect-[12/5]"
         >
           <motion.div
             initial={false}
@@ -129,7 +129,7 @@ export function Features() {
           <div className="absolute inset-0 bg-(--ink)/15" />
 
           <div className="absolute inset-0 grid place-items-center p-6">
-            <div className="w-full max-w-80 overflow-hidden rounded-xl bg-white p-4 text-neutral-900 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.55)] ring-1 ring-black/5">
+            <div className="w-full max-w-80 overflow-hidden rounded-xl bg-white p-4 text-neutral-900 shadow-[0_24px_60px_-20px_rgba(31,22,48,0.088)] ring-1 ring-black/5">
               <AnimatePresence mode="popLayout" initial={false}>
                 <motion.div
                   key={active}
@@ -187,7 +187,7 @@ export function Features() {
                   selected ? "text-(--paper)" : "text-(--paper)/45 hover:text-(--paper)/75",
                 )}
               >
-                <span className="absolute inset-x-0 top-0 h-px bg-white/10" />
+                <span className="absolute inset-x-0 top-0 h-px bg-black/10" />
                 {selected && (
                   <motion.span
                     layoutId={`${id}-indicator`}
@@ -226,7 +226,7 @@ export function Features() {
         </div>
 
         <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4">
-          <Button href="#contact" variant="secondary" scheme="dark" size="lg" rounded>
+          <Button href="#contact" variant="secondary" size="lg" rounded>
             Start a project
             <IconArrowRight data-icon="inline-end" aria-hidden />
           </Button>

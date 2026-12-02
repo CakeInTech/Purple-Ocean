@@ -8,7 +8,7 @@ import { Button, EASE, Eyebrow, MONO, Section } from "@/components/landing/ui";
 
 const EMAIL = "a.yusuf@purpleocean.us";
 
-const TOPICS = ["ERP", "E-Government", "Custom software", "Sourcing & logistics", "Edqio for my school", "Something else"];
+const TOPICS = ["ERP", "E-Government", "Custom software", "General trading", "Edqio for my school", "Something else"];
 
 const PRINCIPLES = [
   { title: "One team, start to finish", body: "The people who scope your project build it, and pick up the phone afterwards." },
@@ -42,9 +42,9 @@ export function Leadership() {
 
         <motion.figure
           {...reveal(0.1)}
-          className="rounded-[20px] bg-[#141414] p-1.5 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.8)] lg:col-span-7"
+          className="rounded-[20px] bg-[#efebe4] p-1.5 shadow-[0_30px_80px_-30px_rgba(31,22,48,0.128)] lg:col-span-7"
         >
-          <div className="flex h-full flex-col rounded-[14px] bg-(--ink) p-6 ring-1 ring-white/[0.06] sm:p-8">
+          <div className="flex h-full flex-col rounded-[14px] bg-(--ink) p-6 ring-1 ring-black/[0.06] sm:p-8">
             <div className="flex items-center gap-4">
               <span
                 aria-hidden
@@ -60,10 +60,10 @@ export function Leadership() {
               </div>
             </div>
             <blockquote className="mt-8 max-w-[52ch] text-xl leading-snug tracking-tight text-pretty text-(--paper)/90 sm:text-2xl">
-              A. Yusuf founded Purple Ocean FZE and leads both sides of the business, the software projects and the
-              trade work. Most of our projects begin with a short email to the address below.
+              A. Yusuf founded Purple Ocean FZE and leads both sides of the business, the general trading and the
+              IT solutions work. Most of our projects begin with a short email to the address below.
             </blockquote>
-            <ul role="list" className="mt-10 grid gap-6 border-t border-white/[0.06] pt-6 sm:grid-cols-3">
+            <ul role="list" className="mt-10 grid gap-6 border-t border-black/[0.06] pt-6 sm:grid-cols-3">
               {PRINCIPLES.map((item) => (
                 <li key={item.title}>
                   <p className="flex items-center gap-2 text-sm font-medium">
@@ -91,7 +91,7 @@ export function Leadership() {
 }
 
 const field =
-  "mt-2 block w-full rounded-lg bg-white/[0.04] px-3.5 py-2.5 text-(--paper) ring-1 ring-white/10 placeholder:text-(--paper)/30 transition-shadow duration-150 focus:ring-2 focus:ring-(--brand) focus:outline-none";
+  "mt-2 block w-full rounded-lg bg-black/[0.04] px-3.5 py-2.5 text-(--paper) ring-1 ring-black/10 placeholder:text-(--paper)/30 transition-shadow duration-150 focus:ring-2 focus:ring-(--brand) focus:outline-none";
 
 export function Contact() {
   const id = useId();
@@ -152,9 +152,9 @@ export function Contact() {
         <form
           onSubmit={onSubmit}
           noValidate
-          className="rounded-[20px] bg-[#141414] p-1.5 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.8)] lg:col-span-7"
+          className="rounded-[20px] bg-[#efebe4] p-1.5 shadow-[0_30px_80px_-30px_rgba(31,22,48,0.128)] lg:col-span-7"
         >
-          <div className="rounded-[14px] bg-(--ink) p-6 ring-1 ring-white/[0.06] sm:p-8">
+          <div className="rounded-[14px] bg-(--ink) p-6 ring-1 ring-black/[0.06] sm:p-8">
             <fieldset>
               <legend className="text-sm font-medium">What is it about?</legend>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -164,8 +164,8 @@ export function Contact() {
                     className={cn(
                       "cursor-pointer rounded-full px-3.5 py-1.5 text-sm ring-1 transition-colors duration-150 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-(--paper)",
                       topic === item
-                        ? "bg-(--brand) text-neutral-950 ring-(--brand)"
-                        : "text-(--paper)/65 ring-white/15 hover:text-(--paper) hover:ring-white/30",
+                        ? "bg-(--brand) text-white ring-(--brand)"
+                        : "text-(--paper)/65 ring-black/15 hover:text-(--paper) hover:ring-black/30",
                     )}
                   >
                     <input
@@ -215,7 +215,7 @@ export function Contact() {
               </p>
             )}
             <div className="mt-6 flex flex-wrap items-center gap-4">
-              <Button type="submit" scheme="dark" size="lg" rounded>
+              <Button type="submit" size="lg" rounded>
                 Send message
                 <IconArrowRight data-icon="inline-end" aria-hidden />
               </Button>

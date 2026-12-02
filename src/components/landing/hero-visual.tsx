@@ -49,12 +49,12 @@ export function HeroVisual() {
   const reduceMotion = useReducedMotion();
 
   return (
-    <div className="rounded-[20px] bg-[#141414] p-1.5 shadow-[0_40px_120px_-30px_rgba(110,60,200,0.45)] ring-1 ring-white/[0.06]">
-      <div className="relative isolate overflow-hidden rounded-[14px] bg-[#12081f] ring-1 ring-white/[0.06]">
+    <div className="rounded-[20px] bg-[#efebe4] p-1.5 shadow-[0_40px_120px_-30px_rgba(110,60,200,0.45)] ring-1 ring-black/[0.06]">
+      <div className="relative isolate overflow-hidden rounded-[14px] bg-[#f2ecfb] ring-1 ring-black/[0.06]">
 
-        <div className="flex items-center justify-between px-5 pt-5 text-[11px] tracking-wider text-white/60 uppercase sm:px-8 sm:pt-7" style={MONO}>
+        <div className="flex items-center justify-between px-5 pt-5 text-[11px] tracking-wider text-(--paper)/60 uppercase sm:px-8 sm:pt-7" style={MONO}>
           <span>Purple Ocean FZE</span>
-          <span className="hidden sm:inline">Where we spend our days</span>
+          <span className="hidden sm:inline">General Trading · IT Solutions</span>
         </div>
 
         <ul role="list" className="grid gap-3 p-5 sm:grid-cols-2 sm:gap-4 sm:p-8 lg:grid-cols-4">
@@ -67,7 +67,7 @@ export function HeroVisual() {
             >
               <a
                 href={offer.href}
-                className="group flex h-full flex-col rounded-xl bg-white p-4 text-neutral-900 shadow-[0_24px_60px_-24px_rgba(0,0,0,0.6)] ring-1 ring-black/5 transition-transform duration-300 ease-out hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:p-5"
+                className="group flex h-full flex-col rounded-xl bg-white p-4 text-neutral-900 shadow-[0_24px_60px_-24px_rgba(31,22,48,0.096)] ring-1 ring-black/5 transition-transform duration-300 ease-out hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:p-5"
               >
                 <div className="flex items-start justify-between">
                   <span className="grid size-9 place-items-center rounded-lg bg-violet-100 text-violet-700">
@@ -96,21 +96,21 @@ export function HeroVisual() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, ease: EASE, delay: 1.6 }}
-          className="mx-5 mb-5 flex flex-col gap-3 rounded-xl bg-black/35 px-4 py-3 ring-1 ring-white/10 backdrop-blur-md sm:mx-8 sm:mb-8 sm:flex-row sm:items-center sm:justify-between"
+          className="mx-5 mb-5 flex flex-col gap-3 rounded-xl bg-white/70 px-4 py-3 ring-1 ring-black/10 backdrop-blur-md sm:mx-8 sm:mb-8 sm:flex-row sm:items-center sm:justify-between"
         >
-          <p className="flex items-center gap-2 text-sm font-medium text-white">
+          <p className="flex items-center gap-2 text-sm font-medium text-(--paper)">
             <IconShip className="size-4 text-(--brand)" stroke={1.75} aria-hidden />
-            Sourcing &amp; logistics
+            General trading
           </p>
           <ol
             aria-label="Trade lane from Asia through the UAE to East Africa"
-            className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] tracking-wider text-white/70 uppercase"
+            className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] tracking-wider text-(--paper)/70 uppercase"
             style={MONO}
           >
             {LANE.map((place, i) => (
               <li key={place} className="flex items-center gap-2">
                 <span className={place === "UAE" ? "text-(--brand)" : undefined}>{place}</span>
-                {i < LANE.length - 1 && <span aria-hidden className="text-white/30">→</span>}
+                {i < LANE.length - 1 && <span aria-hidden className="text-(--paper)/30">→</span>}
               </li>
             ))}
           </ol>

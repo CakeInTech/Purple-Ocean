@@ -28,14 +28,13 @@ export const FONT_MONO = 'var(--font-geist-mono), "Geist Mono", ui-monospace, SF
 export const MONO = { fontFamily: FONT_MONO } satisfies CSSProperties;
 
 export const TOKENS = {
-  "--ink": "#0a0a0a",
-  "--ink-2": "#171717",
-  "--dusk": "#171717",
+  "--ink": "#faf8f5",
+  "--ink-2": "#f2efea",
   "--sand": "#c8b8a8",
   "--rust": "#4b2a6e",
-  "--paper": "#f2efe9",
-  "--canvas": "#f7f6f3",
-  "--brand": "#a970ff",
+  "--paper": "#17131f",
+  "--canvas": "#ffffff",
+  "--brand": "#7a42ee",
   fontFamily: FONT_SANS,
 } as CSSProperties;
 
@@ -128,8 +127,6 @@ const LIGHTEN =
   "hover:[--surface-top:color-mix(in_srgb,var(--surface-base),white_6%)] hover:[--surface-bottom:color-mix(in_srgb,var(--surface-lit),white_6%)]";
 const DARKEN =
   "hover:[--surface-top:color-mix(in_srgb,var(--surface-base),black_4%)] hover:[--surface-bottom:color-mix(in_srgb,var(--surface-lit),black_4%)]";
-const EXPANDED_LIGHTEN =
-  "aria-expanded:[--surface-top:color-mix(in_srgb,var(--surface-base),white_6%)] aria-expanded:[--surface-bottom:color-mix(in_srgb,var(--surface-lit),white_6%)]";
 const EXPANDED_DARKEN =
   "aria-expanded:[--surface-top:color-mix(in_srgb,var(--surface-base),black_4%)] aria-expanded:[--surface-bottom:color-mix(in_srgb,var(--surface-lit),black_4%)]";
 
@@ -157,30 +154,6 @@ const SURFACE_TOKENS = {
     ),
     destructive: cn(
       "text-white [--surface-base:#d0262b] [--surface-lit:#b81a1f] [--surface-edge-top:rgb(255_255_255/0.28)] [--surface-edge-mid:rgb(255_255_255/0)] [--surface-edge-bottom:rgb(0_0_0/0.14)] [--surface-ring:#a11216] [--surface-drop-near:rgb(0_0_0/0.08)] [--surface-drop:rgb(0_0_0/0.1)]",
-      NO_SHEEN,
-      LIGHTEN,
-    ),
-  },
-  dark: {
-    default: cn(
-      "text-neutral-950 [--surface-base:#f5f5f5] [--surface-lit:#dcdcdc] [--surface-sheen:linear-gradient(rgb(255_255_255/0.9),rgb(255_255_255/0)_45%)] [--surface-edge-top:rgb(255_255_255/0)] [--surface-edge-mid:rgb(255_255_255/0)] [--surface-edge-bottom:rgb(0_0_0/0.2)] [--surface-ring:#b8b8b8] [--surface-shade:rgb(0_0_0/0.12)] [--surface-drop-near:rgb(0_0_0/0.3)] [--surface-drop:rgb(0_0_0/0.4)] [--surface-glow:rgb(255_255_255/0.1)]",
-      DARKEN,
-    ),
-    secondary: cn(
-      "text-white [--surface-base:#262626] [--surface-lit:#303030] [--surface-edge-top:#4a4a4a] [--surface-edge-bottom:#2e2e2e] [--surface-ring:#1a1a1a] [--surface-drop-near:transparent] [--surface-drop:rgb(0_0_0/0.4)]",
-      EDGE_MID_MIX,
-      NO_SHEEN,
-      LIGHTEN,
-    ),
-    outline: cn(
-      "text-white [--surface-base:#1a1a1a] [--surface-lit:#141414] [--surface-edge-top:rgb(255_255_255/0)] [--surface-edge-mid:rgb(255_255_255/0)] [--surface-edge-bottom:rgb(0_0_0/0.3)] [--surface-ring:#2e2e2e] [--surface-drop-near:rgb(0_0_0/0.3)] [--surface-drop:rgb(0_0_0/0.4)]",
-      NO_SHEEN,
-      LIGHTEN,
-      EXPANDED_LIGHTEN,
-    ),
-    destructive: cn(
-      "text-white [--surface-base:#c8161b] [--surface-lit:#d0262b] [--surface-edge-top:#e45c60] [--surface-edge-bottom:#cd262b] [--surface-ring:#7a0d10] [--surface-drop-near:transparent] [--surface-drop:rgb(0_0_0/0.4)]",
-      EDGE_MID_MIX,
       NO_SHEEN,
       LIGHTEN,
     ),
@@ -213,7 +186,6 @@ const buttonStyles = cva(
       },
       scheme: {
         light: "focus-visible:ring-neutral-950/20",
-        dark: "focus-visible:ring-white/40",
       },
       size: {
         default:
@@ -244,34 +216,19 @@ const buttonStyles = cva(
       { variant: "secondary", scheme: "light", flat: false, class: SURFACE_TOKENS.light.secondary },
       { variant: "outline", scheme: "light", flat: false, class: SURFACE_TOKENS.light.outline },
       { variant: "destructive", scheme: "light", flat: false, class: SURFACE_TOKENS.light.destructive },
-      { variant: "default", scheme: "dark", flat: false, class: SURFACE_TOKENS.dark.default },
-      { variant: "secondary", scheme: "dark", flat: false, class: SURFACE_TOKENS.dark.secondary },
-      { variant: "outline", scheme: "dark", flat: false, class: SURFACE_TOKENS.dark.outline },
-      { variant: "destructive", scheme: "dark", flat: false, class: SURFACE_TOKENS.dark.destructive },
 
       { variant: "default", scheme: "light", flat: true, class: "text-white before:bg-neutral-900 hover:before:bg-neutral-900/80" },
-      { variant: "default", scheme: "dark", flat: true, class: "text-neutral-950 before:bg-white hover:before:bg-white/80" },
       { variant: "outline", scheme: "light", flat: true, class: "text-neutral-900 before:border-black/10 before:bg-white hover:before:bg-neutral-100 aria-expanded:before:bg-neutral-100" },
-      { variant: "outline", scheme: "dark", flat: true, class: "text-white before:border-white/15 before:bg-white/5 hover:before:bg-white/10 aria-expanded:before:bg-white/10" },
       { variant: "secondary", scheme: "light", flat: true, class: "text-neutral-900 before:bg-neutral-100 hover:before:bg-neutral-200/70 aria-expanded:before:bg-neutral-100" },
-      { variant: "secondary", scheme: "dark", flat: true, class: "text-white before:bg-white/10 hover:before:bg-white/15 aria-expanded:before:bg-white/10" },
       { variant: "destructive", flat: true, class: "text-white before:bg-red-600 hover:before:bg-red-600/90" },
 
       { variant: "ghost", scheme: "light", class: "text-neutral-900 hover:before:bg-black/7 aria-expanded:before:bg-black/7 active:not-aria-[haspopup]:before:bg-black/12 data-pressed:before:bg-black/12" },
-      { variant: "ghost", scheme: "dark", class: "text-white hover:before:bg-white/7 aria-expanded:before:bg-white/7 active:not-aria-[haspopup]:before:bg-white/12 data-pressed:before:bg-white/12" },
       { variant: "link", scheme: "light", class: "text-neutral-900" },
-      { variant: "link", scheme: "dark", class: "text-white" },
       {
         variant: "push",
         scheme: "light",
         class:
           "text-neutral-900 before:bg-white hover:before:bg-neutral-100 aria-expanded:before:bg-neutral-100 [--push-face:color-mix(in_oklch,var(--color-neutral-200),black_6%)] [--push-cast:rgb(0_0_0/0.08)] [--push-sheen:rgb(255_255_255/0.16)]",
-      },
-      {
-        variant: "push",
-        scheme: "dark",
-        class:
-          "text-white before:bg-neutral-800 hover:before:bg-neutral-700 aria-expanded:before:bg-neutral-800 [--push-face:color-mix(in_oklch,var(--color-neutral-800),black_38%)] [--push-cast:rgb(0_0_0/0.5)] [--push-sheen:rgb(255_255_255/0.28)]",
       },
 
       { rounded: true, size: "xs", class: "px-3 has-data-[icon=inline-end]:pe-2 has-data-[icon=inline-start]:ps-2" },

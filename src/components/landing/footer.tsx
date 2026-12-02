@@ -8,10 +8,10 @@ const COLUMNS: { title: string; links: { label: string; href: string; badge?: st
   {
     title: "What we do",
     links: [
+      { label: "General trading", href: "#network" },
       { label: "ERP systems", href: "#services" },
       { label: "E-Government", href: "#services" },
       { label: "Custom software", href: "#services" },
-      { label: "Sourcing & logistics", href: "#network" },
     ],
   },
   {
@@ -45,7 +45,7 @@ export function Footer() {
               <LogoStacked className="h-[4.5rem] w-auto text-(--paper)" />
             </Link>
             <p className="mt-4 max-w-[30ch] text-base text-pretty text-(--paper)/50 sm:text-sm">
-              Software and trade, run from the UAE. ERP, E-Government, custom builds, Edqio for schools, and the shipments in between.
+              General trading and IT solutions, run from the UAE. Goods sourced and shipped East to West, plus ERP, E-Government, custom software and Edqio for schools.
             </p>
           </div>
 
@@ -73,8 +73,8 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mt-16 flex flex-col gap-6 border-t border-white/[0.06] pt-6 text-xs text-(--paper)/45 md:flex-row md:items-center md:justify-between">
-          <p>Purple Ocean FZE · United Arab Emirates · Making It Work</p>
+        <div className="mt-16 flex flex-col gap-6 border-t border-black/[0.06] pt-6 text-xs text-(--paper)/45 md:flex-row md:items-center md:justify-between">
+          <p>Purple Ocean FZE · General Trading &amp; IT Solutions · United Arab Emirates</p>
 
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
             <a href="mailto:a.yusuf@purpleocean.us" className={`hover:text-(--paper)/80 ${focusRing}`}>

@@ -1,6 +1,6 @@
 # Purple Ocean — purpleocean.us
 
-Corporate site for **Purple Ocean FZE**: ERP, E-Gov and custom software, the Edqio school platform (co-developed with Daad Consulting), and global sourcing from the UAE.
+Corporate site for **Purple Ocean FZE**, a General Trading and IT Solutions company: ERP, E-Gov and custom software, the Edqio school platform (co-developed with Daad Consulting), and global sourcing from the UAE.
 
 Built with Next.js (App Router), Tailwind CSS v4 and Motion, on the [Aceternity UI Pro](https://ui.aceternity.com) "Inference" landing page, rewritten for Purple Ocean with a purple accent.
 

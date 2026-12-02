@@ -45,7 +45,7 @@ const SERVICES: Service[] = [
     mark: IconReportMoney,
     title: "ERP",
     description: "Finance, purchasing, stock and people in one place, so month-end stops being a week of spreadsheets.",
-    kind: "Software",
+    kind: "IT Solutions",
     chips: ["Finance", "Procurement", "Inventory", "HR & payroll", "Reporting"],
     context: "Procurement · Approvals inbox",
     intro: "Purchase orders waiting on a decision. Anything over the limit needs a second approver.",
@@ -66,7 +66,7 @@ const SERVICES: Service[] = [
     mark: IconBuildingBank,
     title: "E-Government",
     description: "Services citizens can use from their phone, and a record that holds up when someone asks who approved what.",
-    kind: "Software",
+    kind: "IT Solutions",
     chips: ["Citizen portals", "Licensing & permits", "Case & records", "Two-person approvals", "Audit trail"],
     context: "Ministry of Trade (sample) · Licence LIC-0418",
     intro: "Every step is signed and chained to the one before, so the record cannot be quietly changed.",
@@ -86,7 +86,7 @@ const SERVICES: Service[] = [
     mark: IconCode,
     title: "Custom software",
     description: "Web and mobile apps shaped around how your people already work, not the other way round.",
-    kind: "Software",
+    kind: "IT Solutions",
     chips: ["Discovery", "Web & mobile apps", "Integrations", "Hosting & support"],
     context: "Project plan · Field inspections app",
     intro: "We draw the process on a whiteboard before anyone writes a line of code.",
@@ -105,11 +105,11 @@ const SERVICES: Service[] = [
     },
   },
   {
-    label: "Sourcing & logistics",
+    label: "General trading",
     mark: IconShip,
-    title: "Sourcing & logistics",
-    description: "We find suppliers, check them properly before you pay, and bring the goods to you through the UAE.",
-    kind: "Trade",
+    title: "General trading",
+    description: "We trade a wide range of goods: we find suppliers, check them properly before you pay, and bring the goods to you through the UAE.",
+    kind: "General Trading",
     chips: ["Product sourcing", "Supplier vetting", "Shipping coordination", "East to West"],
     context: "Consolidated shipment CS-1042",
     intro: "Goods from several suppliers, moved as one tracked shipment.",
@@ -177,24 +177,24 @@ export function Catalog() {
             id={`${id}-heading`}
             className="mt-6 max-w-[18ch] text-4xl tracking-tight text-balance sm:text-5xl lg:text-4xl xl:text-5xl"
           >
-            Software we write, <br className="max-sm:hidden" />
-            goods we move
+            General trading and <br className="max-sm:hidden" />
+            IT solutions
           </h2>
           <p className="mt-5 max-w-[44ch] text-base text-pretty text-(--paper)/60">
-            It&apos;s an unusual mix, we know. But the ministries and companies we work with rarely
-            have only a software problem or only a supply problem. Keeping both under one roof means
-            fewer handovers and one number to call.
+            Purple Ocean FZE does two things: general trading and IT solutions. The ministries and
+            companies we work with rarely have only a supply problem or only a software problem.
+            Keeping both under one roof means fewer handovers and one number to call.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Button href="#contact" variant="secondary" scheme="dark" size="lg" rounded>
+            <Button href="#contact" variant="secondary" size="lg" rounded>
               Start a project
               <IconArrowRight data-icon="inline-end" aria-hidden />
             </Button>
-            <Button href="#edqio" variant="outline" scheme="dark" size="lg" rounded>
+            <Button href="#edqio" variant="outline" size="lg" rounded>
               See Edqio
             </Button>
           </div>
-          <ul role="list" className="mt-12 grid grid-cols-1 gap-x-6 gap-y-4 border-t border-white/[0.06] pt-8 sm:grid-cols-2">
+          <ul role="list" className="mt-12 grid grid-cols-1 gap-x-6 gap-y-4 border-t border-black/[0.06] pt-8 sm:grid-cols-2">
             {FEATURES.map((feature) => (
               <li key={feature.label} className="flex items-center gap-3 text-sm text-(--paper)/75">
                 <feature.icon className="size-4 shrink-0 text-(--paper)/45" stroke={1.75} aria-hidden />
@@ -205,7 +205,7 @@ export function Catalog() {
         </div>
 
         <div
-          className="rounded-[20px] bg-[#141414] p-1.5 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.8)]"
+          className="rounded-[20px] bg-[#efebe4] p-1.5 shadow-[0_30px_80px_-30px_rgba(31,22,48,0.128)]"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
@@ -242,7 +242,7 @@ export function Catalog() {
                     {selected && (
                       <motion.span
                         layoutId={`${id}-rail`}
-                        className="absolute inset-0 rounded-xl bg-white/[0.07] ring-1 ring-white/10"
+                        className="absolute inset-0 rounded-xl bg-black/[0.07] ring-1 ring-black/10"
                         transition={reduceMotion ? { duration: 0 } : { type: "spring", bounce: 0.15, duration: 0.45 }}
                       />
                     )}
@@ -274,7 +274,7 @@ export function Catalog() {
               id={`${id}-panel`}
               role="tabpanel"
               aria-labelledby={`${id}-tab-${active}`}
-              className="relative grid min-h-[520px] min-w-0 flex-1 overflow-hidden rounded-[14px] bg-[#0a0a0a] shadow-[0_1px_2px_rgba(0,0,0,0.6),0_4px_12px_-2px_rgba(0,0,0,0.55),0_16px_32px_-12px_rgba(0,0,0,0.7)]"
+              className="relative grid min-h-[520px] min-w-0 flex-1 overflow-hidden rounded-[14px] bg-[#faf8f5] shadow-[0_1px_2px_rgba(31,22,48,0.096),0_4px_12px_-2px_rgba(31,22,48,0.088),0_16px_32px_-12px_rgba(31,22,48,0.112)]"
             >
               <AnimatePresence initial={false}>
                 <motion.div
@@ -307,21 +307,21 @@ function ServicePane({ service, reduceMotion }: { service: Service; reduceMotion
 
   return (
     <>
-      <motion.div {...stagger(0)} className="border-b border-white/[0.06] p-5">
+      <motion.div {...stagger(0)} className="border-b border-black/[0.06] p-5">
         <div className="flex items-center gap-2.5">
           <Mark className="size-6 shrink-0 text-(--brand)" stroke={1.75} aria-hidden />
           <h3 className="truncate text-lg font-medium tracking-tight">{service.title}</h3>
         </div>
         <p className="mt-2 max-w-[52ch] text-sm text-pretty text-(--paper)/55">{service.description}</p>
         <div className="mt-3.5 flex flex-wrap items-center gap-1.5">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/[0.05] py-1 pr-2.5 pl-1.5 text-xs text-(--paper)/80 ring-1 ring-white/10">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-black/[0.05] py-1 pr-2.5 pl-1.5 text-xs text-(--paper)/80 ring-1 ring-black/10">
             <Mark className="size-3.5" stroke={2} aria-hidden />
             {service.kind}
           </span>
           {service.chips.map((chip) => (
             <span
               key={chip}
-              className="rounded-full bg-white/[0.05] px-2.5 py-1 text-xs text-(--paper)/65 ring-1 ring-white/[0.06]"
+              className="rounded-full bg-black/[0.05] px-2.5 py-1 text-xs text-(--paper)/65 ring-1 ring-black/[0.06]"
             >
               {chip}
             </span>
@@ -334,7 +334,7 @@ function ServicePane({ service, reduceMotion }: { service: Service; reduceMotion
           <p className="truncate text-xs text-(--paper)/50" style={MONO}>
             {service.context}
           </p>
-          <span className="shrink-0 rounded-full bg-white/[0.04] px-2 py-0.5 text-[11px] text-(--paper)/45 ring-1 ring-white/[0.08]">
+          <span className="shrink-0 rounded-full bg-black/[0.04] px-2 py-0.5 text-[11px] text-(--paper)/45 ring-1 ring-black/[0.08]">
             Sample data
           </span>
         </motion.div>
@@ -343,7 +343,7 @@ function ServicePane({ service, reduceMotion }: { service: Service; reduceMotion
           {service.intro}
         </motion.p>
 
-        <motion.div {...stagger(3)} className="mt-4 border-t border-white/[0.06] pt-4">
+        <motion.div {...stagger(3)} className="mt-4 border-t border-black/[0.06] pt-4">
           <p className="text-sm font-medium text-(--paper)/90">{sample.title}</p>
           {sample.type === "table" && <SampleTable columns={sample.columns} rows={sample.rows} />}
           {sample.type === "trail" && (
@@ -351,7 +351,7 @@ function ServicePane({ service, reduceMotion }: { service: Service; reduceMotion
               {sample.events.map((event, i) => (
                 <li key={event.hash} className="relative flex gap-3 pb-4 last:pb-0">
                   {i < sample.events.length - 1 && (
-                    <span aria-hidden className="absolute top-5 bottom-0 left-[9px] w-px bg-white/10" />
+                    <span aria-hidden className="absolute top-5 bottom-0 left-[9px] w-px bg-black/10" />
                   )}
                   <span className="relative mt-0.5 grid size-[18px] shrink-0 place-items-center rounded-full bg-(--brand)/15 ring-1 ring-(--brand)/40">
                     <IconCheck className="size-2.5 text-(--brand)" stroke={3} aria-hidden />
@@ -371,7 +371,7 @@ function ServicePane({ service, reduceMotion }: { service: Service; reduceMotion
             </ol>
           )}
           {sample.type === "steps" && (
-            <ol role="list" className="mt-3 overflow-hidden rounded-lg ring-1 ring-white/10">
+            <ol role="list" className="mt-3 overflow-hidden rounded-lg ring-1 ring-black/10">
               {sample.steps.map((step, i) => {
                 const done = i < sample.current;
                 const current = i === sample.current;
@@ -380,8 +380,8 @@ function ServicePane({ service, reduceMotion }: { service: Service; reduceMotion
                     key={step.label}
                     aria-current={current ? "step" : undefined}
                     className={cn(
-                      "flex items-center gap-3 border-t border-white/[0.06] px-3 py-2.5 text-xs first:border-t-0",
-                      current && "bg-white/[0.04]",
+                      "flex items-center gap-3 border-t border-black/[0.06] px-3 py-2.5 text-xs first:border-t-0",
+                      current && "bg-black/[0.04]",
                     )}
                   >
                     <span
@@ -389,7 +389,7 @@ function ServicePane({ service, reduceMotion }: { service: Service; reduceMotion
                         "grid size-5 shrink-0 place-items-center rounded-full text-[10px] tabular-nums ring-1",
                         done && "bg-(--brand)/15 text-(--brand) ring-(--brand)/40",
                         current && "bg-(--brand) text-white ring-(--brand)",
-                        !done && !current && "text-(--paper)/40 ring-white/15",
+                        !done && !current && "text-(--paper)/40 ring-black/15",
                       )}
                       style={MONO}
                     >
@@ -414,12 +414,12 @@ function ServicePane({ service, reduceMotion }: { service: Service; reduceMotion
 
 function SampleTable({ columns, rows }: { columns: string[]; rows: string[][] }) {
   return (
-    <div className="mt-3 overflow-x-auto rounded-lg ring-1 ring-white/10 [scrollbar-width:none]">
+    <div className="mt-3 overflow-x-auto rounded-lg ring-1 ring-black/10 [scrollbar-width:none]">
       <table className="w-full text-left text-xs whitespace-nowrap">
-        <thead className="bg-white/[0.04] text-(--paper)/60">
+        <thead className="bg-black/[0.04] text-(--paper)/60">
           <tr>
             {columns.map((column) => (
-              <th key={column} scope="col" className="border-r border-white/[0.06] px-3 py-2.5 font-medium last:border-r-0">
+              <th key={column} scope="col" className="border-r border-black/[0.06] px-3 py-2.5 font-medium last:border-r-0">
                 {column}
               </th>
             ))}
@@ -427,11 +427,11 @@ function SampleTable({ columns, rows }: { columns: string[]; rows: string[][] })
         </thead>
         <tbody className="text-(--paper)/80">
           {rows.map((row) => (
-            <tr key={row.join("|")} className="border-t border-white/[0.06]">
+            <tr key={row.join("|")} className="border-t border-black/[0.06]">
               {row.map((cell, i) => (
                 <td
                   key={i}
-                  className="border-r border-white/[0.06] px-3 py-2.5 tabular-nums last:border-r-0"
+                  className="border-r border-black/[0.06] px-3 py-2.5 tabular-nums last:border-r-0"
                   style={i === 0 ? MONO : undefined}
                 >
                   {cell}

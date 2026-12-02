@@ -163,8 +163,8 @@ void main() {
   float boxY = 1.0 - smoothstep(16.0, 46.0, abs(fromFocus.y));
   alpha *= 1.0 - 0.9 * boxX * boxY * uFocusAmt;
 
-  vec3 paper = vec3(0.949, 0.937, 0.914);
-  vec3 brand = vec3(0.663, 0.439, 1.0);
+  vec3 paper = vec3(0.090, 0.075, 0.122);
+  vec3 brand = vec3(0.478, 0.259, 0.933);
   float warm = clamp(blip * hot, 0.0, 1.0);
   vec3 color = mix(paper, brand, warm);
 
@@ -355,7 +355,7 @@ export function Network() {
       <div className="relative">
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:pointer-events-none lg:absolute lg:inset-x-0 lg:top-10">
           <div className="lg:pointer-events-auto lg:max-w-xl">
-            <Eyebrow>East to West</Eyebrow>
+            <Eyebrow>General trading</Eyebrow>
             <h2
               id={`${id}-heading`}
               className="mt-6 max-w-[20ch] text-4xl tracking-tight text-balance sm:text-5xl"
@@ -363,8 +363,8 @@ export function Network() {
               The UAE sits in the <br className="max-sm:hidden" />
               middle. So do we.
             </h2>
-            <Button href="#contact" variant="secondary" scheme="dark" size="lg" rounded className="mt-10">
-              Ask about sourcing
+            <Button href="#contact" variant="secondary" size="lg" rounded className="mt-10">
+              Ask about general trading
               <IconArrowRight data-icon="inline-end" aria-hidden />
             </Button>
           </div>
