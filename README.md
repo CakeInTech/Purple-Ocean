@@ -2,27 +2,32 @@
 
 Corporate site for **Purple Ocean FZE**: ERP, E-Gov and custom software, the Edqio school platform (co-developed with Daad Consulting), and global sourcing from the UAE.
 
-Built with Next.js (App Router), Tailwind CSS v4, Motion and [Aceternity UI](https://ui.aceternity.com) components.
+Built with Next.js (App Router), Tailwind CSS v4 and Motion, on the [Aceternity UI Pro](https://ui.aceternity.com) "Inference" landing page, rewritten for Purple Ocean with a purple accent.
 
 ## Run it
 
 ```bash
 npm install
 npm run dev      # http://localhost:3000
-npm run build    # production build
-npm run start    # serve the production build
-npm run lint
-```
-
-## Where things live
+npm run build    # product## Where things live
 
 | Path | What |
 | --- | --- |
-| `src/content/site.ts` | All copy: services, Edqio, routes, founder. Edit text here. |
-| `src/content/depth.ts` | The five "depth" sections and their dye colours. |
-| `src/components/site/` | Page sections (hero, services, Edqio, network, contact, footer). |
-| `src/components/ui/` | Aceternity UI components, restyled for this site. |
-| `src/app/globals.css` | Colour tokens, fonts, texture, focus and selection styles. |
+| `src/app/page.tsx` | The homepage: the order of sections. |
+| `src/components/landing/ui.tsx` | Shared tokens (`--brand` is the purple accent), buttons, section shell. |
+| `src/components/landing/hero.tsx` + `dashboard.tsx` | Nav, headline and the sample client-portal mock. |
+| `src/components/landing/catalog.tsx` | What we build (ERP, E-Government, custom software, sourcing). |
+| `src/components/landing/features.tsx` | How we deliver: discover, build, integrate, support. |
+| `src/components/landing/workflows.tsx` | Interactive "connect every system" diagram. |
+| `src/components/landing/developers.tsx` | Edqio showcase (exported as `Developers`). |
+| `src/components/landing/network.tsx` | East-to-West map from the UAE. |
+| `src/components/landing/leadership.tsx` | Founder (A. Yusuf) and the contact form (opens the visitor's email app). |
+| `src/components/landing/cta.tsx`, `footer.tsx` | Closing call to action and footer. |
+| `public/images/landscape.webp` | Self-hosted template image. |
+
+All numbers inside mock screens are sample data and are labelled that way.
+
+ |
 | `PRODUCT.md` | Product brief used by the impeccable design skill. |
 
 ## Adding Aceternity components
