@@ -8,7 +8,7 @@ const COLUMNS: { title: string; links: { label: string; href: string; badge?: st
   {
     title: "What we do",
     links: [
-      { label: "General trading", href: "#network" },
+      { label: "General trading", href: "#services" },
       { label: "ERP systems", href: "#services" },
       { label: "E-Government", href: "#services" },
       { label: "Custom software", href: "#services" },
@@ -26,7 +26,6 @@ const COLUMNS: { title: string; links: { label: string; href: string; badge?: st
     title: "Company",
     links: [
       { label: "How we build", href: "#how-we-build" },
-      { label: "Leadership", href: "#leadership" },
       { label: "Contact", href: "#contact" },
     ],
   },
@@ -77,8 +76,8 @@ export function Footer() {
           <p>Purple Ocean FZE · General Trading &amp; IT Solutions · United Arab Emirates</p>
 
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            <a href="mailto:a.yusuf@purpleocean.us" className={`hover:text-(--paper)/80 ${focusRing}`}>
-              a.yusuf@purpleocean.us
+            <a href="mailto:info@purpleocean.us" className={`hover:text-(--paper)/80 ${focusRing}`}>
+              info@purpleocean.us
             </a>
             <span>© 2026 Purple Ocean FZE</span>
           </div>

@@ -42,7 +42,7 @@ A UAE-based general trading and IT solutions company that connects East to West:
 ## Brand Commitments
 
 - Legal name: **Purple Ocean FZE**. Tagline on current site: "Making It Work". Theme lines: "Join the Global Economy", "Our Global Network", "Your Resource for Expansion".
-- Leadership: **A. Yusuf**, Founder (approved placeholder bio; owner will correct). Contact: a.yusuf@purpleocean.us.
+- Contact: info@purpleocean.us. No named people on the site (client request, Dec 2026).
 
 ## Evidence on Hand
 

@@ -231,10 +231,10 @@ export function Features() {
             <IconArrowRight data-icon="inline-end" aria-hidden />
           </Button>
           <a
-            href="mailto:a.yusuf@purpleocean.us"
+            href="mailto:info@purpleocean.us"
             className="rounded-sm text-sm text-(--paper)/75 hover:text-(--paper) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--paper)"
           >
-            Email A. Yusuf
+            info@purpleocean.us
           </a>
         </div>
       </div>

@@ -120,8 +120,8 @@ export function Cta() {
                   Start a project
                   <IconArrowRight data-icon="inline-end" aria-hidden />
                 </Button>
-                <Button href="mailto:a.yusuf@purpleocean.us" variant="secondary" size="lg" rounded>
-                  a.yusuf@purpleocean.us
+                <Button href="mailto:info@purpleocean.us" variant="secondary" size="lg" rounded>
+                  info@purpleocean.us
                 </Button>
               </motion.div>
             </div>

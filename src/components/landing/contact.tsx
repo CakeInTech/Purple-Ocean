@@ -1,94 +1,13 @@
 "use client";
 
-import { IconArrowRight, IconCheck, IconMail } from "@tabler/icons-react";
-import { motion, useReducedMotion } from "motion/react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { useId, useState, type FormEvent } from "react";
 import { cn } from "@/lib/utils";
-import { Button, EASE, Eyebrow, MONO, Section } from "@/components/landing/ui";
+import { Button, Eyebrow, MONO, Section } from "@/components/landing/ui";
 
-const EMAIL = "a.yusuf@purpleocean.us";
+export const EMAIL = "info@purpleocean.us";
 
-const TOPICS = ["ERP", "E-Government", "Custom software", "General trading", "Edqio for my school", "Something else"];
-
-const PRINCIPLES = [
-  { title: "One team, start to finish", body: "The people who scope your project build it, and pick up the phone afterwards." },
-  { title: "Everything in writing", body: "Scope, timeline and price agreed before we start. Changes get written down too." },
-  { title: "Made to be kept", body: "Audit trails, access control and handover documents come as standard, not extras." },
-];
-
-export function Leadership() {
-  const id = useId();
-  const reduceMotion = useReducedMotion();
-  const reveal = (delay = 0) => ({
-    initial: { opacity: 0, y: reduceMotion ? 0 : 12 },
-    whileInView: { opacity: 1, y: 0 },
-    viewport: { once: true, amount: 0.3 },
-    transition: { duration: 0.6, ease: EASE, delay },
-  });
-
-  return (
-    <Section id="leadership" labelledBy={`${id}-heading`} className="py-24 sm:py-32">
-      <div className="mx-auto grid max-w-7xl gap-16 px-6 lg:grid-cols-12 lg:gap-10">
-        <motion.div {...reveal()} className="lg:col-span-5">
-          <Eyebrow>Leadership</Eyebrow>
-          <h2 id={`${id}-heading`} className="mt-6 max-w-[16ch] text-4xl font-medium tracking-tight text-balance sm:text-5xl">
-            Who you will be dealing with
-          </h2>
-          <p className="mt-6 max-w-[46ch] text-base text-pretty text-(--paper)/65 sm:text-lg">
-            Purple Ocean is run by its founder. The person who answers your first email stays accountable for
-            the work until it is done.
-          </p>
-        </motion.div>
-
-        <motion.figure
-          {...reveal(0.1)}
-          className="rounded-[20px] bg-[#efebe4] p-1.5 shadow-[0_30px_80px_-30px_rgba(31,22,48,0.128)] lg:col-span-7"
-        >
-          <div className="flex h-full flex-col rounded-[14px] bg-(--ink) p-6 ring-1 ring-black/[0.06] sm:p-8">
-            <div className="flex items-center gap-4">
-              <span
-                aria-hidden
-                className="grid size-14 shrink-0 place-items-center rounded-xl bg-(--brand)/15 text-lg font-semibold text-(--brand)"
-              >
-                AY
-              </span>
-              <div>
-                <p className="text-lg font-medium">A. Yusuf</p>
-                <p className="text-sm text-(--paper)/55" style={MONO}>
-                  FOUNDER · PURPLE OCEAN FZE
-                </p>
-              </div>
-            </div>
-            <blockquote className="mt-8 max-w-[52ch] text-xl leading-snug tracking-tight text-pretty text-(--paper)/90 sm:text-2xl">
-              A. Yusuf founded Purple Ocean FZE and leads both sides of the business, the general trading and the
-              IT solutions work. Most of our projects begin with a short email to the address below.
-            </blockquote>
-            <ul role="list" className="mt-10 grid gap-6 border-t border-black/[0.06] pt-6 sm:grid-cols-3">
-              {PRINCIPLES.map((item) => (
-                <li key={item.title}>
-                  <p className="flex items-center gap-2 text-sm font-medium">
-                    <IconCheck className="size-4 text-(--brand)" stroke={2} aria-hidden />
-                    {item.title}
-                  </p>
-                  <p className="mt-2 text-sm text-pretty text-(--paper)/55">{item.body}</p>
-                </li>
-              ))}
-            </ul>
-            <figcaption className="mt-8">
-              <a
-                href={`mailto:${EMAIL}`}
-                className="inline-flex items-center gap-2 rounded-sm text-sm text-(--paper)/75 hover:text-(--paper) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--paper)"
-              >
-                <IconMail className="size-4" stroke={1.75} aria-hidden />
-                {EMAIL}
-              </a>
-            </figcaption>
-          </div>
-        </motion.figure>
-      </div>
-    </Section>
-  );
-}
+const TOPICS = ["General trading", "IT solutions", "Edqio for my school", "Something else"];
 
 const field =
   "mt-2 block w-full rounded-lg bg-black/[0.04] px-3.5 py-2.5 text-(--paper) ring-1 ring-black/10 placeholder:text-(--paper)/30 transition-shadow duration-150 focus:ring-2 focus:ring-(--brand) focus:outline-none";
@@ -123,11 +42,10 @@ export function Contact() {
         <div className="lg:col-span-5">
           <Eyebrow>Contact</Eyebrow>
           <h2 id={`${id}-heading`} className="mt-6 max-w-[14ch] text-4xl font-medium tracking-tight text-balance sm:text-5xl">
-            Start with a short note
+            Get in touch
           </h2>
           <p className="mt-6 max-w-[42ch] text-base text-pretty text-(--paper)/65 sm:text-lg">
-            You do not need a spec. Tell us what is slowing you down, and we will come back with questions, a
-            rough plan, or an honest &ldquo;this one isn&apos;t for us&rdquo;.
+            Tell us what you need, whether it is goods or software, and we will get back to you.
           </p>
           <dl className="mt-10 space-y-5 text-sm">
             <div>

@@ -3,8 +3,7 @@ import { Catalog } from "@/components/landing/catalog";
 import { Features } from "@/components/landing/features";
 import { Workflows } from "@/components/landing/workflows";
 import { Developers as Edqio } from "@/components/landing/developers";
-import { Network } from "@/components/landing/network";
-import { Leadership, Contact } from "@/components/landing/leadership";
+import { Contact } from "@/components/landing/contact";
 import { Cta } from "@/components/landing/cta";
 import { Footer } from "@/components/landing/footer";
 
@@ -17,8 +16,6 @@ export default function Home() {
         <Features />
         <Workflows />
         <Edqio />
-        <Network />
-        <Leadership />
         <Contact />
         <Cta />
       </main>

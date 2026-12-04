@@ -24,9 +24,8 @@ import { PurpleLandscape } from "@/components/landing/purple-landscape";
 const NAV_LINKS = [
   { href: "#services", label: "Services" },
   { href: "#how-we-build", label: "How we build" },
-  { href: "#network", label: "Trading" },
   { href: "#edqio", label: "Edqio" },
-  { href: "#leadership", label: "Leadership" },
+  { href: "#contact", label: "Contact" },
 ];
 
 
@@ -111,11 +110,9 @@ export function Hero() {
             {...reveal(0.55)}
             className="mt-6 max-w-[48ch] text-base text-pretty text-(--paper)/70 sm:text-lg"
           >
-            Purple Ocean FZE is a general trading and IT solutions company
-            based in the UAE. We source and ship the goods our clients need,
-            and we build ERP, government and custom software, including Edqio
-            for schools. We also take on the unglamorous parts: the customs
-            paperwork, the data migration, the training day.
+            Purple Ocean FZE is a general trading and IT solutions company in
+            the UAE. One partner for the goods you need and the software that
+            runs your organisation.
           </motion.p>
 
           <motion.div
