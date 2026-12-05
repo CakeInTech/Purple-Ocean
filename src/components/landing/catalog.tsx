@@ -10,7 +10,7 @@ import {
 } from "@tabler/icons-react";
 import { motion, useReducedMotion } from "motion/react";
 import { useId } from "react";
-import { Button, EASE, Eyebrow, MONO, Section } from "@/components/landing/ui";
+import { Button, EASE, MONO, Section } from "@/components/landing/ui";
 
 type Service = {
   icon: Icon;
@@ -60,12 +60,11 @@ export function Catalog() {
     <Section id="services" labelledBy={`${id}-heading`} className="py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6">
         <motion.div {...reveal()} className="max-w-3xl">
-          <Eyebrow>What we do</Eyebrow>
           <h2
             id={`${id}-heading`}
-            className="mt-6 max-w-[18ch] text-4xl tracking-tight text-balance sm:text-5xl"
+            className="max-w-[18ch] text-4xl tracking-tight text-balance sm:text-5xl"
           >
-            General trading and IT solutions
+            What we do
           </h2>
           <p className="mt-6 max-w-[62ch] text-base text-pretty text-(--paper)/65 sm:text-lg">
             Purple Ocean FZE is your premier one-stop solution provider, bridging the gap between

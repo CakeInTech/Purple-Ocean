@@ -18,7 +18,6 @@ import { Fragment, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { Button, EASE, TOKENS } from "@/components/landing/ui";
 import { LogoLockup } from "@/components/brand/logo";
-import { HeroVisual } from "@/components/landing/hero-visual";
 import { PurpleLandscape } from "@/components/landing/purple-landscape";
 
 const NAV_LINKS = [
@@ -126,34 +125,6 @@ export function Hero() {
             <Button href="#services" variant="ghost" size="lg" rounded>
               What we do
             </Button>
-          </motion.div>
-        </div>
-
-        <div className="relative z-10 mx-auto mt-16 max-w-6xl px-4 [perspective:1800px] sm:mt-20 sm:px-6">
-          <motion.div
-            initial={reduceMotion ? { opacity: 0 } : { opacity: 0, rotateX: 28, y: 80, scale: 1 }}
-            animate={
-              reduceMotion
-                ? { opacity: 1 }
-                : { opacity: 1, rotateX: 0, y: 0, scale: [1, 1.03, 1] }
-            }
-            transition={
-              reduceMotion
-                ? { duration: 0.4, delay: 0.3 }
-                : {
-                    opacity: { duration: 0.6, delay: 0.45, ease: "easeOut" },
-                    y: { duration: 1.1, delay: 0.45, ease: EASE },
-                    rotateX: { duration: 1.6, delay: 1.35, ease: [0.45, 0, 0.2, 1] },
-                    scale: { duration: 2.2, delay: 1.35, times: [0, 0.55, 1], ease: [[0.45, 0, 0.55, 1], [0.33, 1, 0.68, 1]] },
-                  }
-            }
-            style={{
-              transformOrigin: "50% 100%",
-              willChange: "transform, opacity",
-              backfaceVisibility: "hidden",
-            }}
-          >
-            <HeroVisual />
           </motion.div>
         </div>
 

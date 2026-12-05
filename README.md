@@ -15,7 +15,7 @@ npm run build    # product## Where things live
 | --- | --- |
 | `src/app/page.tsx` | The homepage: the order of sections. |
 | `src/components/landing/ui.tsx` | Shared tokens (`--brand` is the purple accent), buttons, section shell. |
-| `src/components/landing/hero.tsx` + `hero-visual.tsx` | Nav, headline and the four offer cards. |
+| `src/components/landing/hero.tsx` | Nav and headline. |
 | `src/components/landing/purple-landscape.tsx` | The landscape image re-rendered as a purple ordered dither. |
 | `src/components/ui/dither-shader.tsx` | Aceternity UI dither component. |
 | `src/components/landing/catalog.tsx` | What we do: general trading, ERP, E-Government and custom software. |
