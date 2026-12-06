@@ -24,7 +24,7 @@ const SERVICES: Service[] = [
     icon: IconShip,
     kind: "General Trading",
     title: "General trading",
-    description: "A wide range of goods, sourced from trusted suppliers and delivered through the UAE.",
+    description: "A wide range of goods, sourced from trusted suppliers and delivered to your destination.",
   },
   {
     icon: IconReportMoney,
@@ -57,7 +57,7 @@ export function Catalog() {
   });
 
   return (
-    <Section id="services" labelledBy={`${id}-heading`} className="py-24 sm:py-32">
+    <Section id="services" labelledBy={`${id}-heading`} className="pt-12 pb-24 sm:pt-20 sm:pb-32">
       <div className="mx-auto max-w-7xl px-6">
         <motion.div {...reveal()} className="max-w-3xl">
           <h2

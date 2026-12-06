@@ -122,9 +122,6 @@ export function Hero() {
               Tell us what you need
               <IconArrowRight data-icon="inline-end" aria-hidden />
             </Button>
-            <Button href="#services" variant="ghost" size="lg" rounded>
-              What we do
-            </Button>
           </motion.div>
         </div>
 
